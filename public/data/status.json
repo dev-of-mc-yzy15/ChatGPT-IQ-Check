@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T13:40:22.380Z",
+  "checked_at": "2026-12-14T14:37:18.627Z",
   "ok": true,
   "benchmark": "codex-four-weighted-150-v2",
   "score_source": "four-task",
@@ -14,19 +14,19 @@
   "stale_count": 0,
   "round_updated_at": "2026-12-13T04:01:24.558221+00:00",
   "round_progress": {
-    "round_id": "codex-four-repeat-oauth-20261213",
-    "revision": 42251,
-    "state": "published",
+    "round_id": "codex-four-repeat-oauth-20261214",
+    "revision": 42596,
+    "state": "failed",
     "total": 212,
     "answered": 212,
-    "graded": 212,
-    "observed_at": "2026-12-13T04:53:38.375Z",
-    "changed_at": "2026-12-13T04:53:38.375Z"
+    "graded": 211,
+    "observed_at": "2026-12-14T09:28:23.878Z",
+    "changed_at": "2026-12-14T09:28:23.878Z"
   },
   "round_progress_error": null,
-  "stale_days": 0,
-  "score_stale_days": 0,
-  "round_stale_days": 0,
+  "stale_days": 1,
+  "score_stale_days": 1,
+  "round_stale_days": 1,
   "errors": [],
   "legacy_error": "overview: 主摘要端点失败（only 0/34 summaries succeeded (minimum 30); reused: gpt-6.1-sol|low: HTTP 404 for https://api.codexradar.com/api/v1/radar-bench-score?model=gpt-6.1-sol&effort=low&view=summary&selection=user-selected-v1 (not_found: RadarBench is not installed.); reused: gpt-6.1-sol|medium: HTTP 404 for https://api.codexradar.com/api/v1/radar-bench-score?model=gpt-6.1-sol&effort=medium&view=summary&selection=user-selected-v1 (not_found: RadarBench is not installed.); reused: gpt-6.1-sol|high: HTTP 404 for https://api.codexradar.com/api/v1/radar-bench-score?model=gpt-6.1-sol&effort=high&view=summary&selection=user-selected-v1 (not_found: RadarBench is not installed.)），已回落到站点概览 53 条"
 }
