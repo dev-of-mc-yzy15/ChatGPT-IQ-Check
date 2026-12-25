@@ -69,28 +69,28 @@ tests/                  Vitest 单测与组件测试 + fixtures
 
 ### 旧 RadarBench 与站点概览兜底
 
-| 用途 | 地址 |
-|---|---|
-| 候选目录 | `https://codexradar.com/data/radar-bench-binding.json` |
-| 单候选分数 + 历史 | 以 `radar-bench-binding.json` 声明的 `transport_origin` + `endpoint_path` 为准；当前声明为 `https://api.codexradar.com/api/v1/radar-bench-score` |
-| 本轮看板 | `https://codexradar.com/degradation-codex-latest.json` |
-| **兜底源**（binding 不可用或分数停更 ≥7 天） | `https://codexradar.com/` 首页内嵌的 `<script id="home-overview-data">` |
+| 用途                                         | 地址                                                                                                                                             |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 候选目录                                     | `https://codexradar.com/data/radar-bench-binding.json`                                                                                           |
+| 单候选分数 + 历史                            | 以 `radar-bench-binding.json` 声明的 `transport_origin` + `endpoint_path` 为准；当前声明为 `https://api.codexradar.com/api/v1/radar-bench-score` |
+| 本轮看板                                     | `https://codexradar.com/degradation-codex-latest.json`                                                                                           |
+| **兜底源**（binding 不可用或分数停更 ≥7 天） | `https://codexradar.com/` 首页内嵌的 `<script id="home-overview-data">`                                                                          |
 
 旧协议候选、分数与本轮端点带 coverage、历史与分类分。首页概览是另一套四题评分协议，只有分数、成本与耗时；落盘时使用 `site-overview-codex-four` 标识，不与旧协议混算。
 
 ### 现行协议（四题加权）
 
-| 用途 | 地址 |
-|---|---|
-| 24 批次历史分数 | `https://codexradar.com/data/intelligence-trends.json` |
+| 用途             | 地址                                                       |
+| ---------------- | ---------------------------------------------------------- |
+| 24 批次历史分数  | `https://codexradar.com/data/intelligence-trends.json`     |
 | 当前轮逐任务明细 | `https://codexradar.com/data/codex-four-task-results.json` |
 
 四个任务：**秦始皇 60 + 庞贝 45 + 鹈鹕 22.5 + 糖果 22.5 = 150**。单项内部 0–100，乘权重计入总分。与旧 RadarBench 的 0–150 **不可横向比较**。
 
 ### 可选源
 
-| 用途 | 地址 |
-|---|---|
+| 用途                 | 地址                                                              |
+| -------------------- | ----------------------------------------------------------------- |
 | 社区体感（24h 星级） | `https://codexradar.com/api/model-ratings?view=public&window=24h` |
 
 社区体感是**可选源**：抓不到时整轮照常成功，只是不写 `ratings.json`，前端那张卡片显示不可用，不把 `status.ok` 打成 false。它也不进 `status.errors` —— 可选功能的故障不该升格成全站告警。
@@ -138,11 +138,11 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
 
 三个 workflow：
 
-| 文件 | 触发 | 作用 |
-|---|---|---|
-| `.github/workflows/ci.yml` | `pull_request` 与手动 `workflow_dispatch` | `npm ci --ignore-scripts` + `npm audit --omit=dev --audit-level=high --registry=https://registry.npmjs.org/` + `npm test` + `npm run build`（build 含 `tsc -b`、`typecheck:scripts`）+ `npm run check:base` + `npm run check:eol` + `npm run verify:assets` + `npm run e2e`（真 Chromium，先 `npx playwright install --with-deps chromium`）→ PR 闸门 |
-| `.github/workflows/refresh-data.yml` | 每天 UTC 00:30 + 手动 | 跑 `refresh.mjs`，有变化就提交 `public/data/`（带 `[skip ci]`），失败自动开 issue |
-| `.github/workflows/deploy.yml` | push 到 main、`refresh-data` 完成后、手动 | `npm ci --ignore-scripts` + `npm test` + `npm run build` → 上传产物 → 部署 Pages |
+| 文件                                 | 触发                                      | 作用                                                                                                                                                                                                                                                                                                                                                  |
+| ------------------------------------ | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `.github/workflows/ci.yml`           | `pull_request` 与手动 `workflow_dispatch` | `npm ci --ignore-scripts` + `npm audit --omit=dev --audit-level=high --registry=https://registry.npmjs.org/` + `npm test` + `npm run build`（build 含 `tsc -b`、`typecheck:scripts`）+ `npm run check:base` + `npm run check:eol` + `npm run verify:assets` + `npm run e2e`（真 Chromium，先 `npx playwright install --with-deps chromium`）→ PR 闸门 |
+| `.github/workflows/refresh-data.yml` | 每天 UTC 00:30 + 手动                     | 跑 `refresh.mjs`，有变化就提交 `public/data/`（带 `[skip ci]`），失败自动开 issue                                                                                                                                                                                                                                                                     |
+| `.github/workflows/deploy.yml`       | push 到 main、`refresh-data` 完成后、手动 | `npm ci --ignore-scripts` + `npm test` + `npm run build` → 上传产物 → 部署 Pages                                                                                                                                                                                                                                                                      |
 
 > **为什么 refresh 提交后还要靠 `workflow_run` 触发部署？**
 > 用 `GITHUB_TOKEN` 推送产生的 `push` 事件**不会**触发其他 workflow（GitHub 的防递归规则），
@@ -184,15 +184,31 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
       "required_tasks": 64,
       "score_status": "complete",
       "graded_runs_count": 87,
-      "source_scores": { "…": { "score": 0, "coverage": 0, "required_tasks": 0, "graded_runs_count": 0 } },
-      "statistics": { "sample_count": 0, "elapsed_ms_mean": null, "api_equivalent_usd_mean": null },
+      "source_scores": {
+        "…": {
+          "score": 0,
+          "coverage": 0,
+          "required_tasks": 0,
+          "graded_runs_count": 0,
+        },
+      },
+      "statistics": {
+        "sample_count": 0,
+        "elapsed_ms_mean": null,
+        "api_equivalent_usd_mean": null,
+      },
       "latest_graded_at": "ISO8601",
       "history": [
-        { "at": "ISO8601", "score": 124.1, "coverage": 1.0,
-          "required_tasks": 64, "score_status": "complete" }
-      ]
-    }
-  ]
+        {
+          "at": "ISO8601",
+          "score": 124.1,
+          "coverage": 1.0,
+          "required_tasks": 64,
+          "score_status": "complete",
+        },
+      ],
+    },
+  ],
 }
 ```
 
@@ -205,27 +221,52 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
   "checked_at": "ISO8601",
   "source_schema": "…",
   "round": {
-    "id": "…", "status": "…",
-    "started_at": "ISO8601", "completed_at": "ISO8601", "updated_at": "ISO8601",
-    "taskset_version": "…", "task_count": 64, "timings": {}
+    "id": "…",
+    "status": "…",
+    "started_at": "ISO8601",
+    "completed_at": "ISO8601",
+    "updated_at": "ISO8601",
+    "taskset_version": "…",
+    "task_count": 64,
+    "timings": {},
   },
   "tasks": [
-    { "id": "…", "category": "…", "title_zh": "…", "title_en": "…",
-      "weight": 1, "required": true }
+    {
+      "id": "…",
+      "category": "…",
+      "title_zh": "…",
+      "title_en": "…",
+      "weight": 1,
+      "required": true,
+    },
   ],
   "candidates": [
     {
-      "model": "gpt-6.1-sol", "effort": "high",
-      "score": 126.9, "score_max": 150,
-      "score_status": "complete",        // complete | partial
-      "scored_tasks": 64, "total_tasks": 64,
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "score": 126.9,
+      "score_max": 150,
+      "score_status": "complete", // complete | partial
+      "scored_tasks": 64,
+      "total_tasks": 64,
       "tasks": [
-        { "task_id": "…", "status": "…", "reward": 1, "seconds": 12.3, "cost_usd": 0.01 }
+        {
+          "task_id": "…",
+          "status": "…",
+          "reward": 1,
+          "seconds": 12.3,
+          "cost_usd": 0.01,
+        },
       ],
-      "totals": { "seconds": 0, "cost_usd": 0, "cost_known_tasks": 0, "cost_unknown_tasks": 0 },
-      "animation": null                   // 或 { status, score, scores, reason, seconds, cost_usd, asset_url, asset_sha256 }
-    }
-  ]
+      "totals": {
+        "seconds": 0,
+        "cost_usd": 0,
+        "cost_known_tasks": 0,
+        "cost_unknown_tasks": 0,
+      },
+      "animation": null, // 或 { status, score, scores, reason, seconds, cost_usd, asset_url, asset_sha256 }
+    },
+  ],
 }
 ```
 
@@ -238,19 +279,19 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
   "benchmark": "radar-bench",
   "candidates_ok": 34,
   "candidates_total": 34,
-  "binding_total": 34,          // 上游声明的候选数，含被丢弃的
-  "reused_count": 0,            // 抓取失败、回退到旧数据的候选数
-  "missing_count": 0,           // 抓取失败且无旧数据、被丢弃的候选数
+  "binding_total": 34, // 上游声明的候选数，含被丢弃的
+  "reused_count": 0, // 抓取失败、回退到旧数据的候选数
+  "missing_count": 0, // 抓取失败且无旧数据、被丢弃的候选数
   "round_ok": true,
   "latest_graded_at": "ISO8601",
-  "min_latest": "ISO8601",      // 参与候选里最旧的评分时间
-  "stale_count": 0,             // 评分超过 7 天（或时间未知）的候选数
+  "min_latest": "ISO8601", // 参与候选里最旧的评分时间
+  "stale_count": 0, // 评分超过 7 天（或时间未知）的候选数
   "round_updated_at": "ISO8601",
-  "stale_days": 0,              // 分数与轮次两者的较大值；null = 上游没给，未知不等于 0
-  "score_stale_days": 0,        // 只看分数：横幅「分数已超过 7 天未更新」按它判
-  "round_stale_days": 0,        // 只看降智轮次：轮次久不更新不等于分数过期，单独点名
+  "stale_days": 0, // 分数与轮次两者的较大值；null = 上游没给，未知不等于 0
+  "score_stale_days": 0, // 只看分数：横幅「分数已超过 7 天未更新」按它判
+  "round_stale_days": 0, // 只看降智轮次：轮次久不更新不等于分数过期，单独点名
   "score_source": "radar-bench-api", // 或 site-overview：本轮分数取自哪条路
-  "errors": []
+  "errors": [],
 }
 ```
 
@@ -265,13 +306,19 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
   "checked_at": "ISO8601",
   "window": "rolling_24h",
   "window_hours": 24,
-  "source_updated_at": "ISO8601",   // 上游 updated_at；缺失为 null
+  "source_updated_at": "ISO8601", // 上游 updated_at；缺失为 null
   "timezone": "Asia/Shanghai",
-  "total_slots": 56,                // 上游声明的档位总数（含无人投票的）
+  "total_slots": 56, // 上游声明的档位总数（含无人投票的）
   "ratings": [
-    { "id": "gpt-6-astra-max", "model": "gpt-6-astra", "effort": "max",
-      "label": "GPT-6 Astra max", "average": 8.4, "count": 9 }
-  ]
+    {
+      "id": "gpt-6-astra-max",
+      "model": "gpt-6-astra",
+      "effort": "max",
+      "label": "GPT-6 Astra max",
+      "average": 8.4,
+      "count": 9,
+    },
+  ],
 }
 ```
 
@@ -291,25 +338,39 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
     "id": "codex-four-20261116-current-auth-5c",
     "label": "2026-11-16",
     "completed_at": "ISO8601",
-    "expected": 184, "graded": 184,      // 题级：184 个任务全部评分
-    "asset_prefix": "/assets/codex-four-task-20261116-current--"
+    "expected": 184,
+    "graded": 184, // 题级：184 个任务全部评分
+    "asset_prefix": "/assets/codex-four-task-20261116-current--",
   },
   "tasks": [
-    { "id": "combined", "title_zh": "秦始皇", "weight": 60, "max": 100 }
+    { "id": "combined", "title_zh": "秦始皇", "weight": 60, "max": 100 },
     // pompeii 庞贝 45 / pelican 鹈鹕 22.5 / candy 糖果 22.5
   ],
   "candidates": [
-    { "model": "gpt-6.1-sol", "effort": "low", "score": 113.175,
-      "score_status": "complete", "latest_at": "ISO8601",
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "low",
+      "score": 113.175,
+      "score_status": "complete",
+      "latest_at": "ISO8601",
       "tasks": [
-        { "id": "combined", "score": 69, "raw_total": 80.5, "capped": true,
-          "seconds": 254.19, "cost_usd": 0.166 }
+        {
+          "id": "combined",
+          "score": 69,
+          "raw_total": 80.5,
+          "capped": true,
+          "seconds": 254.19,
+          "cost_usd": 0.166,
+        },
         // candy 额外带 correct: true/false，score 恒为 100 或 0
       ],
       "totals": { "seconds": 1193.5, "cost_usd": 0.53 },
-      "history": [ { "at": "ISO8601", "score": 113.175 } ] }
+      "history": [{ "at": "ISO8601", "score": 113.175 }],
+    },
   ],
-  "batches": [ { "id": "…", "label": "2026-11-16", "completed_at": "…", "points": 46 } ]
+  "batches": [
+    { "id": "…", "label": "2026-11-16", "completed_at": "…", "points": 46 },
+  ],
 }
 ```
 
@@ -322,6 +383,7 @@ npm run refresh -- --force  # 内容没变也强制重写（重置时间戳）
 - 转换层拒绝 `all_graded !== true` 的轮次：缺题时总分是「不完整」，不是「低」。
 
 与 `radar-bench.json` 的 **0–150 不可横向比较**——两套题不同。前端把它们放在两个独立 tab 里，不合并、不换算。
+
 - 抓取失败时**不写文件**，盘上保留上一轮结果；前端按它自己的 `checked_at` 显示陈旧。
 
 ### 动画资产：已本地化并渲染
