@@ -1,5 +1,5 @@
 import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
-import type { FourTaskCandidate, FourTaskData } from "../types";
+import type { FourTaskData } from "../types";
 import { fmtDateTime, fmtEffort, fmtScore } from "../lib/format";
 import { ModelName } from "./ModelName";
 import { candidateKey } from "../../scripts/contract.mjs";
@@ -18,6 +18,8 @@ const MODEL_COLORS = [
   "#0369a1",
   "#4d7c0f",
   "#a21caf",
+  "#64748b",
+  "#0891b2",
 ];
 const EFFORT_ORDER = ["low", "medium", "high", "xhigh", "max", "ultra"];
 
@@ -63,8 +65,9 @@ function pointId({ key, index }: PointAddress) {
 }
 
 export function FourTaskPanel({ data }: { data: FourTaskData }) {
-  // 默认全可见：46 条曲线一起看才有「谁在掉」的整体感，单看 Top N 会漏掉中段的异常。
-  const [hidden, setHidden] = useState<Set<string>>(() => new Set());
+  // 默认聚焦常用的「高」档。全档位仍可一键展开，避免首页首屏被几十条曲线淹没。
+  const [effortFilter, setEffortFilter] = useState<string | null>(null);
+  const [hiddenModels, setHiddenModels] = useState<Set<string>>(() => new Set());
   const [selected, setSelected] = useState<string | null>(null);
   const [selectedPoint, setSelectedPoint] = useState<PointAddress | null>(null);
   const [focusedPoint, setFocusedPoint] = useState<PointAddress | null>(null);
@@ -75,44 +78,36 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
     return [...order.keys()];
   }, [data.candidates]);
 
-  const byModel = useMemo(() => {
-    const map = new Map<string, FourTaskCandidate[]>();
-    for (const c of data.candidates) {
-      const list = map.get(c.model) ?? [];
-      list.push(c);
-      map.set(c.model, list);
-    }
-    for (const list of map.values()) {
-      list.sort((a, b) => EFFORT_ORDER.indexOf(a.effort) - EFFORT_ORDER.indexOf(b.effort));
-    }
-    return map;
+  const effortOptions = useMemo(() => {
+    const available = new Set(data.candidates.map((candidate) => candidate.effort));
+    return [
+      ...EFFORT_ORDER.filter((effort) => available.has(effort)),
+      ...[...available].filter((effort) => !EFFORT_ORDER.includes(effort)).sort(),
+    ];
   }, [data.candidates]);
+  const activeEffortFilter = effortFilter && (effortFilter === "all" || effortOptions.includes(effortFilter))
+    ? effortFilter
+    : effortOptions.includes("high")
+      ? "high"
+      : "all";
+  const scopedCandidates = data.candidates.filter((candidate) =>
+    activeEffortFilter === "all" || candidate.effort === activeEffortFilter,
+  );
 
   const ranked = useMemo(
     () => [...data.candidates].sort((a, b) => b.score - a.score),
     [data.candidates],
   );
 
-  const toggle = (key: string) =>
-    setHidden((prev) => {
-      const next = new Set(prev);
-      if (next.has(key)) next.delete(key);
-      else next.add(key);
-      return next;
-    });
-
   const setModelVisible = (model: string, visible: boolean) =>
-    setHidden((prev) => {
+    setHiddenModels((prev) => {
       const next = new Set(prev);
-      for (const c of byModel.get(model) ?? []) {
-        const key = candidateKey(c.model, c.effort);
-        if (visible) next.delete(key);
-        else next.add(key);
-      }
+      if (visible) next.delete(model);
+      else next.add(model);
       return next;
     });
 
-  const visible = data.candidates.filter((c) => !hidden.has(candidateKey(c.model, c.effort)));
+  const visible = scopedCandidates.filter((candidate) => !hiddenModels.has(candidate.model));
 
   // 横轴范围按全部数据算，不随显隐抖动——否则每点一次图例整张图都在缩放，没法比。
   const { min, max } = useMemo(() => {
@@ -142,10 +137,14 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
 
   const selectedPointDetails = selectedPoint
     ? (() => {
-        if (hidden.has(selectedPoint.key)) return null;
         const candidate = data.candidates.find((c) => candidateKey(c.model, c.effort) === selectedPoint.key);
         const point = candidate?.history[selectedPoint.index];
-        if (!candidate || !point) return null;
+        if (
+          !candidate ||
+          !point ||
+          hiddenModels.has(candidate.model) ||
+          (activeEffortFilter !== "all" && candidate.effort !== activeEffortFilter)
+        ) return null;
         const batch = data.batches.find((item) => item.completed_at === point.at);
         return { candidate, point, batch };
       })()
@@ -225,9 +224,36 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
         <h2 id="four-task-trend-heading">四题总分趋势</h2>
         <figure>
           <figcaption className="muted">
-            每个点是一个批次，点击查看数值；方向键逐点切换，Esc 取消选择。同模型同色，点击图例可隐藏。
+            默认显示「高」档，减少曲线重叠。每个点是一个批次，点击查看数值；方向键逐点切换，Esc 取消选择。
             <span className="four-task-chart-mobile-hint">手机端可横向滑动图表。</span>
           </figcaption>
+          <div className="four-task-chart-toolbar">
+            <div className="four-task-effort-filter">
+              <span className="four-task-effort-filter__label">档位</span>
+              <div className="four-task-effort-filter__options" role="group" aria-label="按档位筛选曲线">
+                <button
+                  type="button"
+                  aria-pressed={activeEffortFilter === "all"}
+                  onClick={() => setEffortFilter("all")}
+                >
+                  全部
+                </button>
+                {effortOptions.map((effort) => (
+                  <button
+                    type="button"
+                    key={effort}
+                    aria-pressed={activeEffortFilter === effort}
+                    onClick={() => setEffortFilter(effort)}
+                  >
+                    {fmtEffort(effort)}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <span className="four-task-chart-count" aria-live="polite">
+              显示 {visible.length} / {scopedCandidates.length} 条曲线
+            </span>
+          </div>
           <div className="four-task-chart-scroll" role="region" aria-label="四题趋势图（可横向滚动）" tabIndex={0}>
           <svg
             role="group"
@@ -278,8 +304,8 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
               const effortIndex = Math.max(0, EFFORT_ORDER.indexOf(c.effort));
               const key = candidateKey(c.model, c.effort);
               const isSelected = key === selected || key === selectedPoint?.key;
-              // 同模型 6 档：0.42 起步，每档 +0.11，最高约 0.97。
-              const opacity = 0.42 + effortIndex * 0.11;
+              // 单档视图让模型颜色保持清楚。全档位模式用透明度区分同模型的不同档位。
+              const opacity = activeEffortFilter === "all" ? 0.3 + effortIndex * 0.1 : 0.82;
               const points = c.history
                 .map((p) => `${xOf(new Date(p.at).getTime(), min, max)},${yOf(p.score, data.score_max)}`)
                 .join(" ");
@@ -288,7 +314,7 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
                   <polyline
                     fill="none"
                     stroke={color}
-                    strokeWidth={isSelected ? 3 : 1.4}
+                    strokeWidth={isSelected ? 2.8 : activeEffortFilter === "all" ? 1 : 1.6}
                     strokeOpacity={isSelected ? 1 : opacity}
                     points={points}
                   />
@@ -324,9 +350,9 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
                           className="four-task__point-dot"
                           cx={x}
                           cy={y}
-                          r={active ? 4.5 : 2.5}
+                          r={active ? 4.5 : activeEffortFilter === "all" ? 1.8 : 2.7}
                           fill={color}
-                          fillOpacity={isSelected ? 1 : Math.max(0.7, opacity)}
+                          fillOpacity={isSelected ? 1 : activeEffortFilter === "all" ? opacity : 0.85}
                         />
                       </g>
                     );
@@ -356,65 +382,24 @@ export function FourTaskPanel({ data }: { data: FourTaskData }) {
           </div>
         )}
 
-        {/* 图例按模型分组：46 个平铺按钮看不过来，按模型成束更好找。 */}
-        <div style={{ display: "flex", flexDirection: "column", gap: 6, marginTop: 8 }}>
-          {models.map((model) => {
-            const list = byModel.get(model) ?? [];
+        <div className="four-task-legend" role="group" aria-label="模型曲线显隐">
+          {models.filter((model) => scopedCandidates.some((candidate) => candidate.model === model)).map((model) => {
             const color = MODEL_COLORS[models.indexOf(model) % MODEL_COLORS.length];
-            const allHidden = list.every((c) => hidden.has(candidateKey(c.model, c.effort)));
+            const modelVisible = !hiddenModels.has(model);
+            const modelSeriesCount = scopedCandidates.filter((candidate) => candidate.model === model).length;
             return (
-              <div key={model} style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 6 }}>
+              <div key={model} className="four-task-legend__item">
                 <button
                   type="button"
-                  aria-pressed={!allHidden}
-                  onClick={() => setModelVisible(model, allHidden)}
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: 6,
-                    minWidth: 130,
-                    padding: "2px 8px",
-                    borderRadius: 999,
-                    border: "1px solid var(--line)",
-                    background: "none",
-                    color: "inherit",
-                    cursor: "pointer",
-                    opacity: allHidden ? 0.4 : 1,
-                    fontSize: 12,
-                  }}
+                  className="four-task-legend__model"
+                  aria-pressed={modelVisible}
+                  aria-label={`${model}，${modelVisible ? "隐藏" : "显示"}模型曲线`}
+                  onClick={() => setModelVisible(model, !modelVisible)}
                 >
-                  <span
-                    aria-hidden="true"
-                    style={{ width: 10, height: 10, borderRadius: 999, background: color, display: "inline-block" }}
-                  />
-                  <ModelName name={model} />
+                  <span className="four-task-legend__swatch" aria-hidden="true" style={{ backgroundColor: color }} />
+                  <span className="four-task-legend__name"><ModelName name={model} /></span>
+                  <span className="four-task-legend__count">{modelSeriesCount} 条</span>
                 </button>
-                {list.map((c) => {
-                  const key = candidateKey(c.model, c.effort);
-                  const shown = !hidden.has(key);
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      className="muted"
-                      aria-pressed={shown}
-                      onClick={() => toggle(key)}
-                      style={{
-                        padding: "1px 7px",
-                        borderRadius: 999,
-                        border: "1px solid",
-                        borderColor: shown ? "var(--line)" : "transparent",
-                        background: "none",
-                        color: "inherit",
-                        cursor: "pointer",
-                        opacity: shown ? 1 : 0.35,
-                        fontSize: 11,
-                      }}
-                    >
-                      {fmtEffort(c.effort)}
-                    </button>
-                  );
-                })}
               </div>
             );
           })}

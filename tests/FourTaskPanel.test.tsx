@@ -67,9 +67,32 @@ describe("FourTaskPanel", () => {
     expect(screen.queryByRole("table", { name: "任务明细" })).not.toBeInTheDocument();
   });
 
-  it("图例按模型分组：每个模型一个开关加它的档位按钮", () => {
+  it("默认聚焦高档，可切换到其他档位或显示全部曲线", async () => {
+    const data = makeFourTask();
+    data.candidates.push({
+      ...data.candidates[0],
+      effort: "medium",
+      score: 105,
+      history: data.candidates[0].history.map((point) => ({ ...point, score: point.score - 10 })),
+    });
+    const { container } = render(<FourTaskPanel data={data} />);
+
+    expect(screen.getByRole("button", { name: "高" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText("显示 2 / 2 条曲线")).toBeInTheDocument();
+    expect(container.querySelectorAll(".four-task__point")).toHaveLength(4);
+
+    await userEvent.click(screen.getByRole("button", { name: "中" }));
+    expect(screen.getByText("显示 1 / 1 条曲线")).toBeInTheDocument();
+    expect(container.querySelectorAll(".four-task__point")).toHaveLength(2);
+
+    await userEvent.click(screen.getByRole("button", { name: "全部" }));
+    expect(screen.getByText("显示 3 / 3 条曲线")).toBeInTheDocument();
+    expect(container.querySelectorAll(".four-task__point")).toHaveLength(6);
+  });
+
+  it("模型图例提供独立的显隐开关", () => {
     renderPanel();
-    const modelToggle = screen.getByRole("button", { name: /^A$/ });
+    const modelToggle = screen.getByRole("button", { name: /^A，隐藏模型曲线$/ });
     expect(modelToggle).toHaveAttribute("aria-pressed", "true");
   });
 

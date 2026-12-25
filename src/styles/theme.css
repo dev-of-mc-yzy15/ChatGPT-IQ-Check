@@ -390,6 +390,24 @@ thead th.num { text-align: right; }
 .four-task-chart-scroll { overflow-x: auto; margin-top: var(--sp-3); border-radius: var(--r-sm); }
 .four-task-chart-scroll:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
 .four-task-chart { display: block; width: 100%; height: auto; }
+.four-task-chart-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3); margin-top: var(--sp-4); }
+.four-task-effort-filter { display: flex; align-items: center; flex-wrap: wrap; gap: var(--sp-3); }
+.four-task-effort-filter__label { color: var(--fg-muted); font-size: var(--fs-sm); }
+.four-task-effort-filter__options { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--line-hair); border-radius: var(--r-md); background: var(--bg-overlay); }
+.four-task-effort-filter__options button { min-height: 32px; padding: 5px 10px; border-radius: 6px; color: var(--fg-muted); font-size: var(--fs-sm); white-space: nowrap; transition: color var(--t-fast) var(--ease), background var(--t-fast) var(--ease); }
+.four-task-effort-filter__options button:hover { color: var(--fg); background: var(--bg-raised); }
+.four-task-effort-filter__options button[aria-pressed="true"] { color: var(--selected-fg); background: var(--selected-bg); font-weight: 500; }
+.four-task-effort-filter__options button:focus-visible, .four-task-legend__model:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.four-task-chart-count { color: var(--fg-muted); font: 400 11px/1.4 var(--font-mono); }
+.four-task-legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--sp-2); margin-top: var(--sp-4); }
+.four-task-legend__item { min-width: 0; }
+.four-task-legend__model { display: flex; align-items: center; gap: var(--sp-2); width: 100%; min-height: 38px; padding: 7px 10px; border: 1px solid var(--line-hair); border-radius: var(--r-md); background: var(--bg-base); color: var(--fg-muted); text-align: left; transition: border-color var(--t-fast) var(--ease), background var(--t-fast) var(--ease), opacity var(--t-fast) var(--ease); }
+.four-task-legend__model:hover { border-color: var(--line-strong); background: var(--bg-overlay); color: var(--fg); }
+.four-task-legend__model[aria-pressed="false"] { opacity: .48; }
+.four-task-legend__model[aria-pressed="true"] { color: var(--fg); border-color: var(--line); }
+.four-task-legend__swatch { flex: none; width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 10%, transparent); }
+.four-task-legend__name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-sm); }
+.four-task-legend__count { margin-left: auto; color: var(--fg-faint); font: 400 10px/1 var(--font-mono); white-space: nowrap; }
 .four-task-chart-mobile-hint { display: none; }
 .four-task__point { cursor: pointer; outline: none; }
 .four-task__point-hit { stroke: transparent; stroke-width: 1.5; }
@@ -475,6 +493,10 @@ footer { display: flex; justify-content: space-between; align-items: center; gap
   .section-heading { align-items: center; }
   .round-matrix td button { min-width: 64px; font-size: 14px; }
   .four-task-chart { width: 760px; max-width: none; }
+  .four-task-chart-toolbar { align-items: flex-start; flex-direction: column; }
+  .four-task-effort-filter { align-items: flex-start; flex-direction: column; gap: var(--sp-2); }
+  .four-task-effort-filter__options { max-width: 100%; }
+  .four-task-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .four-task__point-hit { r: 16px; }
   .four-task-chart-mobile-hint { display: inline; margin-left: var(--sp-1); }
   .four-point-readout { position: relative; grid-template-columns: minmax(0, 1fr) auto; gap: var(--sp-3); }
