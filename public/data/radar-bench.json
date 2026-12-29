@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "fetch_id": "32fb09e4-b6ba-427a-8198-d1773bcab722",
-  "generated_at": "2026-12-28T07:05:42.794Z",
-  "checked_at": "2026-12-28T07:05:42.794Z",
+  "fetch_id": "281507da-c7c6-4ef6-89a1-01235eef3929",
+  "generated_at": "2026-12-29T07:29:39.760Z",
+  "checked_at": "2026-12-29T07:29:39.760Z",
   "benchmark": "codex-four-weighted-150-v2",
   "score_version": "codex-four-weighted-150-v2",
   "score_max": 150,
-  "catalog_version": "codex-four-repeat-oauth-20261228-r2",
-  "task_set_sha256": "codex-four-repeat-oauth-20261228-r2",
+  "catalog_version": "codex-four-repeat-oauth-20261229",
+  "task_set_sha256": "codex-four-repeat-oauth-20261229",
   "candidates": [
     {
       "model": "gpt-6.3-astra",
       "effort": "low",
-      "score": 121.63043478260869,
+      "score": 124.86847826086957,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -20,10 +20,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 385603,
-        "api_equivalent_usd_mean": 0.874394
+        "elapsed_ms_mean": 443734,
+        "api_equivalent_usd_mean": 0.90443
       },
-      "latest_graded_at": "2026-12-28T04:37:42.143577+00:00",
+      "latest_graded_at": "2026-12-29T02:27:11.355661+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -171,6 +171,13 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 124.86847826086957,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
@@ -185,10 +192,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 594439,
-        "api_equivalent_usd_mean": 1.333322
+        "elapsed_ms_mean": 580391,
+        "api_equivalent_usd_mean": 1.286752
       },
-      "latest_graded_at": "2026-12-28T04:38:01.227384+00:00",
+      "latest_graded_at": "2026-12-29T02:27:15.519733+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -336,6 +343,13 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.5,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
@@ -350,10 +364,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1122191,
-        "api_equivalent_usd_mean": 3.110816
+        "elapsed_ms_mean": 1172666,
+        "api_equivalent_usd_mean": 2.706692
       },
-      "latest_graded_at": "2026-12-28T04:37:56.060251+00:00",
+      "latest_graded_at": "2026-12-29T02:27:07.431490+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -501,13 +515,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.5,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "score": 126.825,
+      "score": 127.5,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -515,10 +536,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1944320,
-        "api_equivalent_usd_mean": 5.385417
+        "elapsed_ms_mean": 2183637,
+        "api_equivalent_usd_mean": 5.424915
       },
-      "latest_graded_at": "2026-12-28T04:37:33.006124+00:00",
+      "latest_graded_at": "2026-12-29T02:27:02.332515+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -666,13 +687,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.5,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "max",
-      "score": 127.5,
+      "score": 126.825,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -680,10 +708,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 2445860,
-        "api_equivalent_usd_mean": 7.402696
+        "elapsed_ms_mean": 2776572,
+        "api_equivalent_usd_mean": 7.426654
       },
-      "latest_graded_at": "2026-12-28T04:37:32.447296+00:00",
+      "latest_graded_at": "2026-12-29T02:26:50.017311+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -831,6 +859,13 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 126.825,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
@@ -845,10 +880,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1844932,
-        "api_equivalent_usd_mean": 5.420264
+        "elapsed_ms_mean": 2171171,
+        "api_equivalent_usd_mean": 5.581413
       },
-      "latest_graded_at": "2026-12-28T04:37:56.404838+00:00",
+      "latest_graded_at": "2026-12-29T02:27:01.899527+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -996,13 +1031,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.5,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "persistent",
-      "score": 131.325,
+      "score": 142.725,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -1010,10 +1052,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 4211075,
-        "api_equivalent_usd_mean": 14.338079
+        "elapsed_ms_mean": 5051007,
+        "api_equivalent_usd_mean": 15.987982
       },
-      "latest_graded_at": "2026-12-28T04:37:43.536582+00:00",
+      "latest_graded_at": "2026-12-29T02:26:49.049197+00:00",
       "history": [
         {
           "at": "2026-12-12T03:06:35.584130+00:00",
@@ -1161,13 +1203,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 142.725,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "low",
-      "score": 126.825,
+      "score": 122.175,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -1175,10 +1224,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 301694,
-        "api_equivalent_usd_mean": 0.869444
+        "elapsed_ms_mean": 396721,
+        "api_equivalent_usd_mean": 1.066363
       },
-      "latest_graded_at": "2026-12-28T04:37:39.571591+00:00",
+      "latest_graded_at": "2026-12-29T02:27:05.480932+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -1536,13 +1585,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 122.175,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "medium",
-      "score": 126.825,
+      "score": 130.725,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -1550,10 +1606,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 491435,
-        "api_equivalent_usd_mean": 1.243442
+        "elapsed_ms_mean": 536614,
+        "api_equivalent_usd_mean": 1.368883
       },
-      "latest_graded_at": "2026-12-28T04:37:37.925938+00:00",
+      "latest_graded_at": "2026-12-29T02:27:10.801751+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -1911,13 +1967,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 130.725,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "high",
-      "score": 131.325,
+      "score": 127.5,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -1925,10 +1988,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 829953,
-        "api_equivalent_usd_mean": 2.299686
+        "elapsed_ms_mean": 733451,
+        "api_equivalent_usd_mean": 1.789496
       },
-      "latest_graded_at": "2026-12-28T04:37:03.591613+00:00",
+      "latest_graded_at": "2026-12-29T02:27:10.376765+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -2286,6 +2349,13 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.5,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
@@ -2300,10 +2370,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1456175,
-        "api_equivalent_usd_mean": 3.812456
+        "elapsed_ms_mean": 1403285,
+        "api_equivalent_usd_mean": 3.670675
       },
-      "latest_graded_at": "2026-12-28T04:37:50.651267+00:00",
+      "latest_graded_at": "2026-12-29T02:27:03.937444+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -2661,13 +2731,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 132,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "max",
-      "score": 132,
+      "score": 150,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -2675,10 +2752,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 3236194,
-        "api_equivalent_usd_mean": 8.793904
+        "elapsed_ms_mean": 3240794,
+        "api_equivalent_usd_mean": 7.744114
       },
-      "latest_graded_at": "2026-12-28T04:37:13.629326+00:00",
+      "latest_graded_at": "2026-12-29T02:26:00.413927+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -3036,13 +3113,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 150,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "ultra",
-      "score": 131.325,
+      "score": 137.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -3050,10 +3134,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1433132,
-        "api_equivalent_usd_mean": 3.785124
+        "elapsed_ms_mean": 1284302,
+        "api_equivalent_usd_mean": 3.249102
       },
-      "latest_graded_at": "2026-12-28T04:37:14.837825+00:00",
+      "latest_graded_at": "2026-12-29T02:27:12.334997+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -3411,13 +3495,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 137.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "low",
-      "score": 129.44347826086957,
+      "score": 116.925,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -3425,10 +3516,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 457383,
-        "api_equivalent_usd_mean": 0.331966
+        "elapsed_ms_mean": 403857,
+        "api_equivalent_usd_mean": 0.293898
       },
-      "latest_graded_at": "2026-12-28T04:37:51.868346+00:00",
+      "latest_graded_at": "2026-12-29T02:27:10.341659+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -3786,13 +3877,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 116.925,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "medium",
-      "score": 130.725,
+      "score": 131.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -3800,10 +3898,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 811820,
-        "api_equivalent_usd_mean": 0.6089
+        "elapsed_ms_mean": 719806,
+        "api_equivalent_usd_mean": 0.496091
       },
-      "latest_graded_at": "2026-12-28T04:37:20.396157+00:00",
+      "latest_graded_at": "2026-12-29T02:27:15.446441+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -4161,13 +4259,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 131.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "high",
-      "score": 131.1,
+      "score": 130.725,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -4175,10 +4280,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1562936,
-        "api_equivalent_usd_mean": 1.104786
+        "elapsed_ms_mean": 1406954,
+        "api_equivalent_usd_mean": 0.962057
       },
-      "latest_graded_at": "2026-12-28T04:37:17.632128+00:00",
+      "latest_graded_at": "2026-12-29T02:26:50.363864+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -4536,13 +4641,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 130.725,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "xhigh",
-      "score": 131.4,
+      "score": 132,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -4550,10 +4662,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1383441,
-        "api_equivalent_usd_mean": 0.967602
+        "elapsed_ms_mean": 1666816,
+        "api_equivalent_usd_mean": 1.113955
       },
-      "latest_graded_at": "2026-12-28T04:37:48.664644+00:00",
+      "latest_graded_at": "2026-12-29T02:26:48.361377+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -4911,13 +5023,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 132,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "max",
-      "score": 131.325,
+      "score": 131.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -4925,10 +5044,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 4478486,
-        "api_equivalent_usd_mean": 1.623638
+        "elapsed_ms_mean": 4413556,
+        "api_equivalent_usd_mean": 1.590805
       },
-      "latest_graded_at": "2026-12-28T04:37:29.150322+00:00",
+      "latest_graded_at": "2026-12-29T02:26:38.486769+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -5286,13 +5405,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 131.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "ultra",
-      "score": 136.725,
+      "score": 131.325,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -5300,10 +5426,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1971538,
-        "api_equivalent_usd_mean": 1.098524
+        "elapsed_ms_mean": 1634669,
+        "api_equivalent_usd_mean": 1.169007
       },
-      "latest_graded_at": "2026-12-28T04:37:40.496314+00:00",
+      "latest_graded_at": "2026-12-29T02:27:15.380768+00:00",
       "history": [
         {
           "at": "2026-11-17T22:21:37.351972+00:00",
@@ -5661,13 +5787,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 131.325,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "low",
-      "score": 85.8375,
+      "score": 88.8375,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -5675,10 +5808,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 241487,
-        "api_equivalent_usd_mean": 0.091084
+        "elapsed_ms_mean": 269596,
+        "api_equivalent_usd_mean": 0.076654
       },
-      "latest_graded_at": "2026-12-28T04:37:27.302009+00:00",
+      "latest_graded_at": "2026-12-29T02:27:06.240274+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -6211,13 +6344,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 88.8375,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "medium",
-      "score": 99.4014705882353,
+      "score": 92.71985294117647,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -6225,10 +6365,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 280991,
-        "api_equivalent_usd_mean": 0.091691
+        "elapsed_ms_mean": 274910,
+        "api_equivalent_usd_mean": 0.079025
       },
-      "latest_graded_at": "2026-12-28T04:37:03.321454+00:00",
+      "latest_graded_at": "2026-12-29T02:26:21.077838+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -6761,13 +6901,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 92.71985294117647,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "high",
-      "score": 96.8375,
+      "score": 87.525,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -6775,10 +6922,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 285141,
-        "api_equivalent_usd_mean": 0.10413
+        "elapsed_ms_mean": 323975,
+        "api_equivalent_usd_mean": 0.116326
       },
-      "latest_graded_at": "2026-12-28T04:37:36.618669+00:00",
+      "latest_graded_at": "2026-12-29T02:26:44.065404+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -7311,13 +7458,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 87.525,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "xhigh",
-      "score": 104.69558823529412,
+      "score": 107.76136363636364,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -7325,10 +7479,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 564449,
-        "api_equivalent_usd_mean": 0.198888
+        "elapsed_ms_mean": 575126,
+        "api_equivalent_usd_mean": 0.19052
       },
-      "latest_graded_at": "2026-12-28T04:37:20.460784+00:00",
+      "latest_graded_at": "2026-12-29T02:26:28.667525+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -7861,13 +8015,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 107.76136363636364,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "max",
-      "score": 131.1,
+      "score": 129.0375,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -7875,10 +8036,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 2266033,
-        "api_equivalent_usd_mean": 0.620811
+        "elapsed_ms_mean": 1723323,
+        "api_equivalent_usd_mean": 0.666703
       },
-      "latest_graded_at": "2026-12-28T04:34:01.102901+00:00",
+      "latest_graded_at": "2026-12-29T02:24:54.854705+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -8411,13 +8572,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 129.0375,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "ultra",
-      "score": 118.5828947368421,
+      "score": 121.0840909090909,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -8425,10 +8593,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 534713,
-        "api_equivalent_usd_mean": 0.18822
+        "elapsed_ms_mean": 595191,
+        "api_equivalent_usd_mean": 0.221667
       },
-      "latest_graded_at": "2026-12-28T04:37:15.861631+00:00",
+      "latest_graded_at": "2026-12-29T02:26:45.415980+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -8961,13 +9129,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 121.0840909090909,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "low",
-      "score": 98.95714285714286,
+      "score": 128.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -8975,10 +9150,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 417507,
-        "api_equivalent_usd_mean": 0.237115
+        "elapsed_ms_mean": 528243,
+        "api_equivalent_usd_mean": 0.288954
       },
-      "latest_graded_at": "2026-12-28T04:36:38.549731+00:00",
+      "latest_graded_at": "2026-12-29T02:26:34.782021+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -9511,13 +9686,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 128.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "medium",
-      "score": 127.65,
+      "score": 128.625,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -9525,10 +9707,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 722490,
-        "api_equivalent_usd_mean": 0.445197
+        "elapsed_ms_mean": 727706,
+        "api_equivalent_usd_mean": 0.412078
       },
-      "latest_graded_at": "2026-12-28T04:35:55.746973+00:00",
+      "latest_graded_at": "2026-12-29T02:26:57.533296+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -10061,13 +10243,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 128.625,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "high",
-      "score": 131.5923913043478,
+      "score": 127.63846153846154,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -10075,10 +10264,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 3554404,
-        "api_equivalent_usd_mean": 0.878239
+        "elapsed_ms_mean": 1341030,
+        "api_equivalent_usd_mean": 0.653102
       },
-      "latest_graded_at": "2026-12-28T04:44:08.622163+00:00",
+      "latest_graded_at": "2026-12-29T02:25:41.367973+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -10611,6 +10800,13 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.63846153846154,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
@@ -10625,10 +10821,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 3472614,
-        "api_equivalent_usd_mean": 0.989972
+        "elapsed_ms_mean": 3883843,
+        "api_equivalent_usd_mean": 1.068208
       },
-      "latest_graded_at": "2026-12-28T04:35:36.312431+00:00",
+      "latest_graded_at": "2026-12-29T02:26:45.558666+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -11161,13 +11357,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 131.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "max",
-      "score": 131.4,
+      "score": 129.6,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -11175,10 +11378,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 4818020,
-        "api_equivalent_usd_mean": 1.174486
+        "elapsed_ms_mean": 4895035,
+        "api_equivalent_usd_mean": 1.351181
       },
-      "latest_graded_at": "2026-12-28T04:35:55.961053+00:00",
+      "latest_graded_at": "2026-12-29T02:24:30.087567+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -11711,13 +11914,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 129.6,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "score": 138.21818181818182,
+      "score": 137.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -11725,10 +11935,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 4094010,
-        "api_equivalent_usd_mean": 1.256944
+        "elapsed_ms_mean": 1986430,
+        "api_equivalent_usd_mean": 1.02492
       },
-      "latest_graded_at": "2026-12-28T04:35:45.188321+00:00",
+      "latest_graded_at": "2026-12-29T02:26:33.718934+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -12261,13 +12471,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 137.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "low",
-      "score": 127.8,
+      "score": 127.35,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -12275,10 +12492,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 742394,
-        "api_equivalent_usd_mean": 2.198169
+        "elapsed_ms_mean": 678926,
+        "api_equivalent_usd_mean": 2.055803
       },
-      "latest_graded_at": "2026-12-28T04:37:15.996765+00:00",
+      "latest_graded_at": "2026-12-29T02:26:54.448284+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -12804,13 +13021,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.35,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "medium",
-      "score": 131.4,
+      "score": 112.425,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -12818,10 +13042,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 763231,
-        "api_equivalent_usd_mean": 2.336644
+        "elapsed_ms_mean": 638501,
+        "api_equivalent_usd_mean": 1.899932
       },
-      "latest_graded_at": "2026-12-28T04:38:02.580911+00:00",
+      "latest_graded_at": "2026-12-29T02:26:23.773072+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -13347,13 +13571,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 112.425,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "high",
-      "score": 131.4,
+      "score": 127.93846153846154,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -13361,10 +13592,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 907215,
-        "api_equivalent_usd_mean": 3.211724
+        "elapsed_ms_mean": 863685,
+        "api_equivalent_usd_mean": 2.775046
       },
-      "latest_graded_at": "2026-12-28T04:36:52.024935+00:00",
+      "latest_graded_at": "2026-12-29T02:27:04.982020+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -13890,13 +14121,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 127.93846153846154,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "xhigh",
-      "score": 131.4,
+      "score": 137.175,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -13904,10 +14142,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1523705,
-        "api_equivalent_usd_mean": 5.091326
+        "elapsed_ms_mean": 4897000,
+        "api_equivalent_usd_mean": 4.944998
       },
-      "latest_graded_at": "2026-12-28T04:34:00.364987+00:00",
+      "latest_graded_at": "2026-12-29T02:25:50.499124+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -14433,13 +14671,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 137.175,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "max",
-      "score": 144.9,
+      "score": 137.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -14447,10 +14692,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 2417047,
-        "api_equivalent_usd_mean": 7.231635
+        "elapsed_ms_mean": 4293895,
+        "api_equivalent_usd_mean": 6.483713
       },
-      "latest_graded_at": "2026-12-28T04:35:03.136587+00:00",
+      "latest_graded_at": "2026-12-29T02:25:06.295403+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -14976,13 +15221,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 137.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "ultra",
-      "score": 137.175,
+      "score": 131.4,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -14990,10 +15242,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 4007119,
-        "api_equivalent_usd_mean": 6.220428
+        "elapsed_ms_mean": 3016888,
+        "api_equivalent_usd_mean": 5.132269
       },
-      "latest_graded_at": "2026-12-28T04:36:01.345854+00:00",
+      "latest_graded_at": "2026-12-29T02:25:41.191418+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -15519,13 +15771,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 131.4,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "low",
-      "score": 87.525,
+      "score": 90.0375,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -15533,10 +15792,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 408956,
-        "api_equivalent_usd_mean": 0.330049
+        "elapsed_ms_mean": 338464,
+        "api_equivalent_usd_mean": 0.25069
       },
-      "latest_graded_at": "2026-12-28T04:36:48.799933+00:00",
+      "latest_graded_at": "2026-12-29T02:26:09.747459+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -16062,13 +16321,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 90.0375,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "medium",
-      "score": 100.93636363636364,
+      "score": 90.86785714285715,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -16076,10 +16342,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 940504,
-        "api_equivalent_usd_mean": 0.735166
+        "elapsed_ms_mean": 693829,
+        "api_equivalent_usd_mean": 0.529101
       },
-      "latest_graded_at": "2026-12-28T04:36:47.170225+00:00",
+      "latest_graded_at": "2026-12-29T02:24:58.565643+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -16605,13 +16871,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 90.86785714285715,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "high",
-      "score": 125.325,
+      "score": 114.36136363636363,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -16619,10 +16892,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1049377,
-        "api_equivalent_usd_mean": 0.911677
+        "elapsed_ms_mean": 1231328,
+        "api_equivalent_usd_mean": 1.174352
       },
-      "latest_graded_at": "2026-12-28T04:36:34.037152+00:00",
+      "latest_graded_at": "2026-12-29T02:25:11.984113+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -17148,13 +17421,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 114.36136363636363,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "xhigh",
-      "score": 99.9,
+      "score": 120.94239130434782,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -17162,10 +17442,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1347856,
-        "api_equivalent_usd_mean": 1.183562
+        "elapsed_ms_mean": 1270108,
+        "api_equivalent_usd_mean": 1.105425
       },
-      "latest_graded_at": "2026-12-28T04:37:01.227860+00:00",
+      "latest_graded_at": "2026-12-29T02:24:30.615314+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -17691,13 +17971,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 120.94239130434782,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "max",
-      "score": 106.475,
+      "score": 99.93552631578947,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -17705,10 +17992,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1610413,
-        "api_equivalent_usd_mean": 1.387134
+        "elapsed_ms_mean": 1879848,
+        "api_equivalent_usd_mean": 1.809044
       },
-      "latest_graded_at": "2026-12-28T04:35:16.073727+00:00",
+      "latest_graded_at": "2026-12-29T02:23:14.861051+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -18234,13 +18521,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 99.93552631578947,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "ultra",
-      "score": 107.8875,
+      "score": 100.77236842105263,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -18248,10 +18542,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 2249712,
-        "api_equivalent_usd_mean": 1.896474
+        "elapsed_ms_mean": 2024601,
+        "api_equivalent_usd_mean": 2.02892
       },
-      "latest_graded_at": "2026-12-28T04:34:47.644819+00:00",
+      "latest_graded_at": "2026-12-29T02:25:28.218349+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -18777,13 +19071,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 100.77236842105263,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "low",
-      "score": 49.411184210526315,
+      "score": 46.75,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -18791,10 +19092,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 250788,
-        "api_equivalent_usd_mean": 0.010885
+        "elapsed_ms_mean": 282967,
+        "api_equivalent_usd_mean": 0.010437
       },
-      "latest_graded_at": "2026-12-28T04:37:50.972730+00:00",
+      "latest_graded_at": "2026-12-29T02:27:24.244345+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -19320,13 +19621,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 46.75,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "medium",
-      "score": 47.8125,
+      "score": 80.89285714285714,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -19334,10 +19642,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 310545,
-        "api_equivalent_usd_mean": 0.01169
+        "elapsed_ms_mean": 340966,
+        "api_equivalent_usd_mean": 0.012548
       },
-      "latest_graded_at": "2026-12-28T04:36:24.163223+00:00",
+      "latest_graded_at": "2026-12-29T02:26:42.169792+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -19863,13 +20171,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 80.89285714285714,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "high",
-      "score": 72.1875,
+      "score": 85.21607142857142,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -19877,10 +20192,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 387355,
-        "api_equivalent_usd_mean": 0.014467
+        "elapsed_ms_mean": 372927,
+        "api_equivalent_usd_mean": 0.013495
       },
-      "latest_graded_at": "2026-12-28T04:36:20.633343+00:00",
+      "latest_graded_at": "2026-12-29T02:24:29.928741+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -20406,13 +20721,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 85.21607142857142,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "xhigh",
-      "score": 89.07236842105263,
+      "score": 86.80147058823529,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -20420,10 +20742,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1576157,
-        "api_equivalent_usd_mean": 0.071106
+        "elapsed_ms_mean": 1301332,
+        "api_equivalent_usd_mean": 0.052102
       },
-      "latest_graded_at": "2026-12-28T04:31:23.357444+00:00",
+      "latest_graded_at": "2026-12-29T02:22:51.080156+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -20949,13 +21271,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 86.80147058823529,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "max",
-      "score": 90.725,
+      "score": 91.70921052631579,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -20963,10 +21292,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1854354,
-        "api_equivalent_usd_mean": 0.092481
+        "elapsed_ms_mean": 1326446,
+        "api_equivalent_usd_mean": 0.047857
       },
-      "latest_graded_at": "2026-12-28T04:33:40.227226+00:00",
+      "latest_graded_at": "2026-12-29T02:26:04.635575+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -21492,13 +21821,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 91.70921052631579,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "low",
-      "score": 67.35,
+      "score": 72.64411764705882,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -21506,10 +21842,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 297096,
-        "api_equivalent_usd_mean": 0.022505
+        "elapsed_ms_mean": 317005,
+        "api_equivalent_usd_mean": 0.02169
       },
-      "latest_graded_at": "2026-12-28T04:37:01.269475+00:00",
+      "latest_graded_at": "2026-12-29T02:26:19.984067+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -22035,13 +22371,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 72.64411764705882,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "medium",
-      "score": 76.54736842105262,
+      "score": 92.9375,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -22049,10 +22392,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 681164,
-        "api_equivalent_usd_mean": 0.057957
+        "elapsed_ms_mean": 570096,
+        "api_equivalent_usd_mean": 0.043929
       },
-      "latest_graded_at": "2026-12-28T04:36:23.167287+00:00",
+      "latest_graded_at": "2026-12-29T02:26:06.138982+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -22578,13 +22921,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 92.9375,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "high",
-      "score": 80.8125,
+      "score": 83.00735294117646,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -22592,10 +22942,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1282368,
-        "api_equivalent_usd_mean": 0.138015
+        "elapsed_ms_mean": 1247341,
+        "api_equivalent_usd_mean": 0.130977
       },
-      "latest_graded_at": "2026-12-28T04:35:18.622453+00:00",
+      "latest_graded_at": "2026-12-29T02:23:17.803454+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -23121,13 +23471,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 83.00735294117646,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "xhigh",
-      "score": 88.9375,
+      "score": 84,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -23135,10 +23492,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 1950495,
-        "api_equivalent_usd_mean": 0.225939
+        "elapsed_ms_mean": 1855918,
+        "api_equivalent_usd_mean": 0.224713
       },
-      "latest_graded_at": "2026-12-28T04:33:06.692614+00:00",
+      "latest_graded_at": "2026-12-29T02:18:25.576121+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -23664,13 +24021,20 @@
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 84,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "max",
-      "score": 90.9375,
+      "score": 91.67647058823529,
       "coverage": 4,
       "required_tasks": 4,
       "score_status": "complete",
@@ -23678,10 +24042,10 @@
       "source_scores": {},
       "statistics": {
         "sample_count": 1,
-        "elapsed_ms_mean": 3376120,
-        "api_equivalent_usd_mean": 0.546695
+        "elapsed_ms_mean": 4190743,
+        "api_equivalent_usd_mean": 0.535284
       },
-      "latest_graded_at": "2026-12-28T04:20:34.907325+00:00",
+      "latest_graded_at": "2026-12-29T02:12:24.891388+00:00",
       "history": [
         {
           "at": "2026-10-27T09:09:42.511199+00:00",
@@ -24204,6 +24568,13 @@
         {
           "at": "2026-12-28T04:46:46.079173+00:00",
           "score": 90.9375,
+          "coverage": 4,
+          "required_tasks": 4,
+          "score_status": "complete"
+        },
+        {
+          "at": "2026-12-29T03:21:24.347230+00:00",
+          "score": 91.67647058823529,
           "coverage": 4,
           "required_tasks": 4,
           "score_status": "complete"
