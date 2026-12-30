@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:29:39.760Z",
-  "checked_at": "2026-12-29T07:29:39.760Z",
+  "generated_at": "2026-12-30T06:55:25.831Z",
+  "checked_at": "2026-12-30T06:55:25.831Z",
   "protocol": "codex-four-weighted-150-v2",
   "score_max": 150,
   "round": {
-    "id": "codex-four-repeat-oauth-20261229",
-    "label": "2026-12-29",
-    "completed_at": "2026-12-29T03:21:29.306784+00:00",
+    "id": "codex-four-repeat-oauth-20261230",
+    "label": "2026-12-30",
+    "completed_at": "2026-12-30T02:56:46.526565+00:00",
     "expected": 212,
     "graded": 212,
-    "asset_prefix": "/assets/codex-four-task-auto-11be028e70df7c446fd2bd90--"
+    "asset_prefix": "/assets/codex-four-task-auto-61a26d77ede9f59d0c8f77bd--"
   },
   "tasks": [
     {
@@ -42,48 +42,48 @@
     {
       "model": "gpt-6.3-astra",
       "effort": "low",
-      "score": 124.86847826086957,
+      "score": 121.63043478260869,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:11.355661+00:00",
+      "latest_at": "2026-12-30T02:54:51.683675+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 62.5,
           "raw_total": 62.5,
           "capped": true,
-          "seconds": 186.7939339876175,
-          "cost_usd": 0.3790736
+          "seconds": 131.43219312652946,
+          "cost_usd": 0.3046684
         },
         {
           "id": "pompeii",
-          "score": 95.65217391304348,
-          "raw_total": 95.65217391304348,
+          "score": 86.95652173913044,
+          "raw_total": 86.95652173913044,
           "capped": false,
-          "seconds": 136.83853593096137,
-          "cost_usd": 0.2493992,
-          "reward": 0.9565217391304348
+          "seconds": 108.38080282881856,
+          "cost_usd": 0.2399776,
+          "reward": 0.8695652173913043
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 95.22945884242654,
-          "cost_usd": 0.2296944
+          "seconds": 96.01226154342294,
+          "cost_usd": 0.2008356
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 24.871745243668556,
-          "cost_usd": 0.0462624,
+          "seconds": 24.11783879622817,
+          "cost_usd": 0.0461824,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 443.73367400467396,
-        "cost_usd": 0.90443
+        "seconds": 359.9430962949991,
+        "cost_usd": 0.791664
       },
       "history": [
         {
@@ -173,54 +173,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 124.86847826086957
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 121.63043478260869
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "medium",
-      "score": 127.5,
+      "score": 121.63043478260869,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:15.519733+00:00",
+      "latest_at": "2026-12-30T02:54:22.882781+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 62.5,
           "raw_total": 62.5,
           "capped": true,
-          "seconds": 265.045088224113,
-          "cost_usd": 0.5143092
+          "seconds": 189.84022453799844,
+          "cost_usd": 0.4665512
         },
         {
           "id": "pompeii",
-          "score": 100,
-          "raw_total": 100,
+          "score": 86.95652173913044,
+          "raw_total": 86.95652173913044,
           "capped": false,
-          "seconds": 104.4314325004816,
-          "cost_usd": 0.2316492,
-          "reward": 1
+          "seconds": 156.61010899022222,
+          "cost_usd": 0.3830196,
+          "reward": 0.8695652173913043
         },
         {
           "id": "pelican",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 176.69300178065896,
-          "cost_usd": 0.4209772
+          "seconds": 171.33449951559305,
+          "cost_usd": 0.3927512
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 34.221364956349134,
-          "cost_usd": 0.119816,
+          "seconds": 32.36889515444636,
+          "cost_usd": 0.0444624,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 580.3908874616027,
-        "cost_usd": 1.286752
+        "seconds": 550.1537281982601,
+        "cost_usd": 1.286784
       },
       "history": [
         {
@@ -310,31 +314,35 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.5
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 121.63043478260869
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "score": 127.5,
+      "score": 137.1,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:07.431490+00:00",
+      "latest_at": "2026-12-30T02:54:58.458235+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 62.5,
-          "raw_total": 62.5,
+          "score": 78.5,
+          "raw_total": 78.5,
           "capped": true,
-          "seconds": 548.9855957850814,
-          "cost_usd": 1.1340984
+          "seconds": 529.9358927085996,
+          "cost_usd": 1.446724
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 144.53853023052216,
-          "cost_usd": 0.3658248,
+          "seconds": 154.4849878810346,
+          "cost_usd": 0.4758524,
           "reward": 1
         },
         {
@@ -342,22 +350,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 455.2206374630332,
-          "cost_usd": 1.1330004
+          "seconds": 479.72468600422144,
+          "cost_usd": 1.204188
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 23.92091054469347,
-          "cost_usd": 0.073768,
+          "seconds": 27.418778996914625,
+          "cost_usd": 0.105576,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1172.6656740233302,
-        "cost_usd": 2.706692
+        "seconds": 1191.5643455907702,
+        "cost_usd": 3.23234
       },
       "history": [
         {
@@ -447,6 +455,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.5
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 137.1
         }
       ]
     },
@@ -455,23 +467,23 @@
       "effort": "xhigh",
       "score": 127.5,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:02.332515+00:00",
+      "latest_at": "2026-12-30T02:54:31.960244+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 62.5,
           "raw_total": 62.5,
           "capped": true,
-          "seconds": 1097.0514577925205,
-          "cost_usd": 2.7964964
+          "seconds": 847.4194166325033,
+          "cost_usd": 2.5050452
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 290.4568204469979,
-          "cost_usd": 0.5968128,
+          "seconds": 198.08944435417652,
+          "cost_usd": 0.7495012,
           "reward": 1
         },
         {
@@ -479,22 +491,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 765.458363391459,
-          "cost_usd": 1.9776636
+          "seconds": 780.062652811408,
+          "cost_usd": 2.411816
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 30.67063871026039,
-          "cost_usd": 0.0539424,
+          "seconds": 25.318402890115976,
+          "cost_usd": 0.109656,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 2183.637280341238,
-        "cost_usd": 5.424915
+        "seconds": 1850.8899166882038,
+        "cost_usd": 5.776018
       },
       "history": [
         {
@@ -584,54 +596,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.5
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 127.5
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "max",
-      "score": 126.825,
+      "score": 127.5,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:50.017311+00:00",
+      "latest_at": "2026-12-30T02:54:30.484841+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 62.5,
           "raw_total": 62.5,
           "capped": true,
-          "seconds": 1400.5826393440366,
-          "cost_usd": 3.6449204
+          "seconds": 1077.1023524068296,
+          "cost_usd": 3.2786472
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 241.27066959813237,
-          "cost_usd": 0.7639144,
+          "seconds": 217.81058069318533,
+          "cost_usd": 0.7818492,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 1102.4985363408923,
-          "cost_usd": 2.9024432
+          "seconds": 1057.5957996174693,
+          "cost_usd": 3.3586736
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 32.21990158036351,
-          "cost_usd": 0.115376,
+          "seconds": 28.568506997078657,
+          "cost_usd": 0.0571824,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 2776.571746863425,
-        "cost_usd": 7.426654
+        "seconds": 2381.077239714563,
+        "cost_usd": 7.476352
       },
       "history": [
         {
@@ -721,6 +737,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 126.825
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 127.5
         }
       ]
     },
@@ -729,23 +749,23 @@
       "effort": "ultra",
       "score": 127.5,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:01.899527+00:00",
+      "latest_at": "2026-12-30T02:54:51.198864+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 62.5,
           "raw_total": 62.5,
           "capped": true,
-          "seconds": 928.4828700758517,
-          "cost_usd": 2.0456028
+          "seconds": 951.678600307554,
+          "cost_usd": 2.9342016
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 316.79903446882963,
-          "cost_usd": 0.9840852,
+          "seconds": 159.4380831308663,
+          "cost_usd": 0.6403244,
           "reward": 1
         },
         {
@@ -753,22 +773,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 897.8838227838278,
-          "cost_usd": 2.4737812
+          "seconds": 756.2062052041292,
+          "cost_usd": 2.4161572
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 28.005137465894222,
-          "cost_usd": 0.077944,
+          "seconds": 28.268476001918316,
+          "cost_usd": 0.0554384,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 2171.1708647944033,
-        "cost_usd": 5.581413
+        "seconds": 1895.5913646444678,
+        "cost_usd": 6.046122
       },
       "history": [
         {
@@ -858,54 +878,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.5
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 127.5
         }
       ]
     },
     {
       "model": "gpt-6.3-astra",
       "effort": "persistent",
-      "score": 142.725,
+      "score": 137.1,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:49.049197+00:00",
+      "latest_at": "2026-12-30T02:54:57.398455+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 89,
-          "raw_total": 89,
+          "score": 78.5,
+          "raw_total": 78.5,
           "capped": true,
-          "seconds": 3067.3416817374527,
-          "cost_usd": 10.0238672
+          "seconds": 2298.9596794843674,
+          "cost_usd": 8.902038
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 323.0062397159636,
-          "cost_usd": 0.8701688,
+          "seconds": 345.4239498190582,
+          "cost_usd": 1.3293268,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 1631.7368515469134,
-          "cost_usd": 4.9699624
+          "seconds": 1628.381564039737,
+          "cost_usd": 5.6937336
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 28.922071993350983,
-          "cost_usd": 0.123984,
+          "seconds": 42.62060954421759,
+          "cost_usd": 0.0620256,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 5051.006844993681,
-        "cost_usd": 15.987982
+        "seconds": 4315.38580288738,
+        "cost_usd": 15.987124
       },
       "history": [
         {
@@ -995,54 +1019,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 142.725
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 137.1
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "low",
-      "score": 122.175,
+      "score": 127.5,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:05.480932+00:00",
+      "latest_at": "2026-12-30T02:55:10.919646+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 61,
-          "raw_total": 61,
+          "score": 62.5,
+          "raw_total": 62.5,
           "capped": true,
-          "seconds": 114.83604407310486,
-          "cost_usd": 0.318456
+          "seconds": 98.12598172202706,
+          "cost_usd": 0.2949436
         },
         {
           "id": "pompeii",
-          "score": 91.66666666666666,
-          "raw_total": 91.66666666666666,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 170.7466511838138,
-          "cost_usd": 0.3544552,
-          "reward": 0.9166666666666666
+          "seconds": 398.71535557881,
+          "cost_usd": 1.0149388,
+          "reward": 1
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 91.13400283828378,
-          "cost_usd": 0.2769716
+          "seconds": 69.82384245470166,
+          "cost_usd": 0.1531984
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 20.00433101505041,
-          "cost_usd": 0.11648,
+          "seconds": 28.368826553225517,
+          "cost_usd": 0.0977328,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 396.72102911025286,
-        "cost_usd": 1.066363
+        "seconds": 595.0340063087642,
+        "cost_usd": 1.560814
       },
       "history": [
         {
@@ -1252,54 +1280,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 122.175
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 127.5
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "medium",
-      "score": 130.725,
+      "score": 127.5,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:10.801751+00:00",
+      "latest_at": "2026-12-30T02:54:53.540317+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 70,
+          "score": 62.5,
+          "raw_total": 62.5,
           "capped": true,
-          "seconds": 123.88772604614496,
-          "cost_usd": 0.3236264
+          "seconds": 158.98523741960526,
+          "cost_usd": 0.4323184
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 268.6211146004498,
-          "cost_usd": 0.6746156,
+          "seconds": 194.48999617993832,
+          "cost_usd": 0.576696,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 121.8366875872016,
-          "cost_usd": 0.2856488
+          "seconds": 90.22637298703194,
+          "cost_usd": 0.267464
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 22.268874045461416,
-          "cost_usd": 0.084992,
+          "seconds": 22.91843792423606,
+          "cost_usd": 0.0440144,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 536.6144022792578,
-        "cost_usd": 1.368883
+        "seconds": 466.62004451081157,
+        "cost_usd": 1.320493
       },
       "history": [
         {
@@ -1509,31 +1541,35 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 130.725
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 127.5
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "high",
-      "score": 127.5,
+      "score": 132,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:10.376765+00:00",
+      "latest_at": "2026-12-30T02:54:55.461956+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 62.5,
-          "raw_total": 62.5,
+          "score": 70,
+          "raw_total": 70,
           "capped": true,
-          "seconds": 309.9036387130618,
-          "cost_usd": 0.7593152
+          "seconds": 360.2157613411546,
+          "cost_usd": 0.901002
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 205.93871968612075,
-          "cost_usd": 0.42616,
+          "seconds": 174.5889343433082,
+          "cost_usd": 0.444322,
           "reward": 1
         },
         {
@@ -1541,22 +1577,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 196.48970632255077,
-          "cost_usd": 0.5201492
+          "seconds": 250.99701669812202,
+          "cost_usd": 0.625424
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 21.118798665702343,
-          "cost_usd": 0.083872,
+          "seconds": 21.81900128349662,
+          "cost_usd": 0.1188,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 733.4508633874357,
-        "cost_usd": 1.789496
+        "seconds": 807.6207136660814,
+        "cost_usd": 2.089548
       },
       "history": [
         {
@@ -1766,31 +1802,35 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.5
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 132
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "xhigh",
-      "score": 132,
+      "score": 137.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:03.937444+00:00",
+      "latest_at": "2026-12-30T02:54:51.691681+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 70,
-          "raw_total": 70,
+          "score": 79,
+          "raw_total": 100,
           "capped": true,
-          "seconds": 609.7902768850327,
-          "cost_usd": 1.5831188
+          "seconds": 611.8902406617999,
+          "cost_usd": 1.5579252
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 242.29504946246743,
-          "cost_usd": 0.6256412,
+          "seconds": 231.19293993711472,
+          "cost_usd": 0.662138,
           "reward": 1
         },
         {
@@ -1798,22 +1838,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 523.8792424313724,
-          "cost_usd": 1.3352748
+          "seconds": 497.2287272326648,
+          "cost_usd": 1.2375952
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 27.32054739817977,
-          "cost_usd": 0.12664,
+          "seconds": 24.31772432476282,
+          "cost_usd": 0.1246,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1403.2851161770523,
-        "cost_usd": 3.670675
+        "seconds": 1364.6296321563423,
+        "cost_usd": 3.582258
       },
       "history": [
         {
@@ -2023,31 +2063,35 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 132
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 137.4
         }
       ]
     },
     {
       "model": "gpt-6.2-astra",
       "effort": "max",
-      "score": 150,
+      "score": 131.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:00.413927+00:00",
+      "latest_at": "2026-12-30T02:53:57.340994+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 100,
-          "raw_total": 100,
+          "score": 69,
+          "raw_total": 92.5,
           "capped": true,
-          "seconds": 1186.3617255091667,
-          "cost_usd": 3.0696324
+          "seconds": 1157.3587852492929,
+          "cost_usd": 3.0553312
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 350.043499622494,
-          "cost_usd": 0.9716236,
+          "seconds": 372.26088170707226,
+          "cost_usd": 1.1183416,
           "reward": 1
         },
         {
@@ -2055,22 +2099,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 1650.413876362145,
-          "cost_usd": 3.5967232
+          "seconds": 1258.2714534550905,
+          "cost_usd": 2.6323504
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 53.975248254835606,
-          "cost_usd": 0.1061344,
+          "seconds": 45.00770516693592,
+          "cost_usd": 0.16404,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 3240.7943497486413,
-        "cost_usd": 7.744114
+        "seconds": 2832.8988255783916,
+        "cost_usd": 6.970063
       },
       "history": [
         {
@@ -2280,6 +2324,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 150
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.4
         }
       ]
     },
@@ -2288,23 +2336,23 @@
       "effort": "ultra",
       "score": 137.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:12.334997+00:00",
+      "latest_at": "2026-12-30T02:54:55.442688+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 79,
-          "raw_total": 100,
+          "raw_total": 98.5,
           "capped": true,
-          "seconds": 523.9336999431252,
-          "cost_usd": 1.3820084
+          "seconds": 643.445074595511,
+          "cost_usd": 1.7177424
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 234.07144859433174,
-          "cost_usd": 0.5904136,
+          "seconds": 218.6282858401537,
+          "cost_usd": 0.5604116,
           "reward": 1
         },
         {
@@ -2312,22 +2360,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 499.5767837613821,
-          "cost_usd": 1.22549
+          "seconds": 492.0286220870912,
+          "cost_usd": 1.2499832
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 26.720024526119232,
-          "cost_usd": 0.0511904,
+          "seconds": 28.01438096910715,
+          "cost_usd": 0.132416,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1284.3019568249583,
-        "cost_usd": 3.249102
+        "seconds": 1382.116363491863,
+        "cost_usd": 3.660553
       },
       "history": [
         {
@@ -2537,54 +2585,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 137.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 137.4
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "low",
-      "score": 116.925,
+      "score": 119.71071428571429,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:10.341659+00:00",
+      "latest_at": "2026-12-30T02:55:07.136323+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 68.5,
           "raw_total": 68.5,
           "capped": true,
-          "seconds": 147.64021467790008,
-          "cost_usd": 0.0953893
+          "seconds": 127.37986895814538,
+          "cost_usd": 0.093356
         },
         {
           "id": "pompeii",
-          "score": 70,
-          "raw_total": 70,
+          "score": 76.19047619047619,
+          "raw_total": 76.19047619047619,
           "capped": false,
-          "seconds": 122.2114126086235,
-          "cost_usd": 0.0992744,
-          "reward": 0.7
+          "seconds": 191.93901239335537,
+          "cost_usd": 0.1423752,
+          "reward": 0.7619047619047619
         },
         {
           "id": "pelican",
           "score": 97,
           "raw_total": 97,
           "capped": false,
-          "seconds": 114.7872091718018,
-          "cost_usd": 0.0705921
+          "seconds": 116.47929884120822,
+          "cost_usd": 0.0837165
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 19.21801109239459,
-          "cost_usd": 0.028642,
+          "seconds": 20.167732506990433,
+          "cost_usd": 0.029052,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 403.85684755072,
-        "cost_usd": 0.293898
+        "seconds": 455.9659126996994,
+        "cost_usd": 0.3485
       },
       "history": [
         {
@@ -2794,6 +2846,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 116.925
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 119.71071428571429
         }
       ]
     },
@@ -2802,23 +2858,23 @@
       "effort": "medium",
       "score": 131.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:15.446441+00:00",
+      "latest_at": "2026-12-30T02:55:07.129690+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 69,
           "raw_total": 70,
           "capped": true,
-          "seconds": 312.1588968299329,
-          "cost_usd": 0.1868236
+          "seconds": 310.04767956212163,
+          "cost_usd": 0.1919954
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 166.53559716045856,
-          "cost_usd": 0.1416004,
+          "seconds": 182.1479582414031,
+          "cost_usd": 0.1458497,
           "reward": 1
         },
         {
@@ -2826,22 +2882,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 220.29121609777212,
-          "cost_usd": 0.1379845
+          "seconds": 269.54757921025157,
+          "cost_usd": 0.1905132
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 20.820205438882113,
-          "cost_usd": 0.029682,
+          "seconds": 23.518114421516657,
+          "cost_usd": 0.0199632,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 719.8059155270457,
-        "cost_usd": 0.496091
+        "seconds": 785.261331435293,
+        "cost_usd": 0.548322
       },
       "history": [
         {
@@ -3051,54 +3107,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 131.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.4
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "high",
-      "score": 130.725,
+      "score": 115.22727272727272,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:50.363864+00:00",
+      "latest_at": "2026-12-30T02:54:55.676560+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 100,
+          "score": 62.5,
+          "raw_total": 62.5,
           "capped": true,
-          "seconds": 555.6851278431714,
-          "cost_usd": 0.3627292
+          "seconds": 768.6555060371757,
+          "cost_usd": 0.2900821
         },
         {
           "id": "pompeii",
-          "score": 100,
-          "raw_total": 100,
+          "score": 72.72727272727273,
+          "raw_total": 72.72727272727273,
           "capped": false,
-          "seconds": 414.93008644878864,
-          "cost_usd": 0.316964,
-          "reward": 1
+          "seconds": 228.47031308338046,
+          "cost_usd": 0.2489676,
+          "reward": 0.7272727272727273
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 414.8691445067525,
-          "cost_usd": 0.2708951
+          "seconds": 487.7765791788697,
+          "cost_usd": 0.3129649
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 21.46935473009944,
-          "cost_usd": 0.0114688,
+          "seconds": 22.768658369779587,
+          "cost_usd": 0.0118688,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1406.953713528812,
-        "cost_usd": 0.962057
+        "seconds": 1507.6710566692054,
+        "cost_usd": 0.863883
       },
       "history": [
         {
@@ -3308,6 +3368,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 130.725
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 115.22727272727272
         }
       ]
     },
@@ -3316,23 +3380,23 @@
       "effort": "xhigh",
       "score": 132,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:48.361377+00:00",
+      "latest_at": "2026-12-30T02:54:55.489286+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 70,
           "raw_total": 70,
           "capped": true,
-          "seconds": 620.6439665667713,
-          "cost_usd": 0.3946363
+          "seconds": 607.6398230791092,
+          "cost_usd": 0.4066912
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 412.411922454834,
-          "cost_usd": 0.2943107,
+          "seconds": 307.7200244292617,
+          "cost_usd": 0.2489633,
           "reward": 1
         },
         {
@@ -3340,22 +3404,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 609.340447768569,
-          "cost_usd": 0.4120091
+          "seconds": 582.489476185292,
+          "cost_usd": 0.3773602
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 24.419489573687315,
-          "cost_usd": 0.0129988,
+          "seconds": 27.869055781513453,
+          "cost_usd": 0.032942,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1666.8158263638616,
-        "cost_usd": 1.113955
+        "seconds": 1525.7183794751763,
+        "cost_usd": 1.065957
       },
       "history": [
         {
@@ -3565,31 +3629,35 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 132
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 132
         }
       ]
     },
     {
       "model": "gpt-6.2-sol",
       "effort": "max",
-      "score": 131.4,
+      "score": 150,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:38.486769+00:00",
+      "latest_at": "2026-12-30T02:54:42.397065+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 90,
+          "score": 100,
+          "raw_total": 100,
           "capped": true,
-          "seconds": 1102.1441998891532,
-          "cost_usd": 0.7877719
+          "seconds": 954.8886026591063,
+          "cost_usd": 0.6699095
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 317.6550611294806,
-          "cost_usd": 0.2475601,
+          "seconds": 432.51987283304334,
+          "cost_usd": 0.3459497,
           "reward": 1
         },
         {
@@ -3597,22 +3665,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 2960.834235806018,
-          "cost_usd": 0.5281201
+          "seconds": 991.636456605047,
+          "cost_usd": 0.4503254
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 32.92235356941819,
-          "cost_usd": 0.0273532,
+          "seconds": 40.620143573731184,
+          "cost_usd": 0.0306132,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 4413.55585039407,
-        "cost_usd": 1.590805
+        "seconds": 2419.6650756709278,
+        "cost_usd": 1.496798
       },
       "history": [
         {
@@ -3822,6 +3890,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 131.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 150
         }
       ]
     },
@@ -3830,23 +3902,23 @@
       "effort": "ultra",
       "score": 131.325,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:15.380768+00:00",
+      "latest_at": "2026-12-30T02:55:14.877112+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 70,
           "raw_total": 70,
           "capped": true,
-          "seconds": 703.8045697212219,
-          "cost_usd": 0.4529464
+          "seconds": 661.9989163056016,
+          "cost_usd": 0.4281008
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 355.81021121144295,
-          "cost_usd": 0.3328592,
+          "seconds": 363.55373196676373,
+          "cost_usd": 0.2789329,
           "reward": 1
         },
         {
@@ -3854,22 +3926,22 @@
           "score": 97,
           "raw_total": 97,
           "capped": false,
-          "seconds": 549.88169362396,
-          "cost_usd": 0.3596141
+          "seconds": 456.4208205603063,
+          "cost_usd": 0.3128681
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 25.17283084988594,
-          "cost_usd": 0.0235872,
+          "seconds": 23.518709003925323,
+          "cost_usd": 0.0228472,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1634.6693054065108,
-        "cost_usd": 1.169007
+        "seconds": 1505.492177836597,
+        "cost_usd": 1.042749
       },
       "history": [
         {
@@ -4079,54 +4151,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 131.325
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.325
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "low",
-      "score": 88.8375,
+      "score": 95.12171052631578,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:06.240274+00:00",
+      "latest_at": "2026-12-30T02:55:36.892606+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 59,
-          "raw_total": 66,
+          "score": 60,
+          "raw_total": 60,
           "capped": true,
-          "seconds": 123.4355588555336,
-          "cost_usd": 0.0334858
+          "seconds": 99.92783631011844,
+          "cost_usd": 0.0367276
         },
         {
           "id": "pompeii",
-          "score": 40,
-          "raw_total": 40,
+          "score": 52.63157894736842,
+          "raw_total": 52.63157894736842,
           "capped": false,
-          "seconds": 56.01085752993822,
-          "cost_usd": 0.0188057,
-          "reward": 0.4
+          "seconds": 45.57198495045304,
+          "cost_usd": 0.01428345,
+          "reward": 0.5263157894736842
         },
         {
           "id": "pelican",
           "score": 57.5,
           "raw_total": 57.5,
           "capped": false,
-          "seconds": 62.57829302176833,
-          "cost_usd": 0.01858455
+          "seconds": 72.04357379302382,
+          "cost_usd": 0.02161145
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 27.571317546069622,
-          "cost_usd": 0.0057775,
+          "seconds": 69.52603202685714,
+          "cost_usd": 0.01959065,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 269.5960269533098,
-        "cost_usd": 0.076654
+        "seconds": 287.06942708045244,
+        "cost_usd": 0.092213
       },
       "history": [
         {
@@ -4436,54 +4512,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 88.8375
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 95.12171052631578
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "medium",
-      "score": 92.71985294117647,
+      "score": 96.20921052631579,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:21.077838+00:00",
+      "latest_at": "2026-12-30T02:54:33.482094+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 70,
+          "score": 59,
+          "raw_total": 68.5,
           "capped": true,
-          "seconds": 112.98981527984142,
-          "cost_usd": 0.0338537
+          "seconds": 107.01515555009246,
+          "cost_usd": 0.0336612
         },
         {
           "id": "pompeii",
-          "score": 35.294117647058826,
-          "raw_total": 35.294117647058826,
+          "score": 52.63157894736842,
+          "raw_total": 52.63157894736842,
           "capped": false,
-          "seconds": 59.37404865399003,
-          "cost_usd": 0.01693955,
-          "reward": 0.35294117647058826
+          "seconds": 81.1252876482904,
+          "cost_usd": 0.02529525,
+          "reward": 0.5263157894736842
         },
         {
           "id": "pelican",
-          "score": 57.5,
-          "raw_total": 57.5,
+          "score": 65,
+          "raw_total": 65,
           "capped": false,
-          "seconds": 70.37605924159288,
-          "cost_usd": 0.02126575
+          "seconds": 67.87376167625189,
+          "cost_usd": 0.02041165
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 32.17041748389602,
-          "cost_usd": 0.0069655,
+          "seconds": 30.9197361394763,
+          "cost_usd": 0.0078999,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 274.91034065932035,
-        "cost_usd": 0.079025
+        "seconds": 286.93394101411104,
+        "cost_usd": 0.087268
       },
       "history": [
         {
@@ -4793,54 +4873,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 92.71985294117647
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 96.20921052631579
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "high",
-      "score": 87.525,
+      "score": 96.525,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:44.065404+00:00",
+      "latest_at": "2026-12-30T02:54:19.666931+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 59,
-          "raw_total": 68.5,
+          "score": 69,
+          "raw_total": 70,
           "capped": true,
-          "seconds": 122.3863538056612,
-          "cost_usd": 0.0426193
+          "seconds": 108.01500958949327,
+          "cost_usd": 0.03368095
         },
         {
           "id": "pompeii",
-          "score": 33.33333333333333,
-          "raw_total": 33.33333333333333,
+          "score": 40,
+          "raw_total": 40,
           "capped": false,
-          "seconds": 78.38083354383707,
-          "cost_usd": 0.02490845,
-          "reward": 0.3333333333333333
+          "seconds": 123.73072182759643,
+          "cost_usd": 0.0442049,
+          "reward": 0.4
         },
         {
           "id": "pelican",
           "score": 65,
           "raw_total": 65,
           "capped": false,
-          "seconds": 87.93650145083666,
-          "cost_usd": 0.0349857
+          "seconds": 70.87664179503918,
+          "cost_usd": 0.02188765
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 35.27130913734436,
-          "cost_usd": 0.0138121,
+          "seconds": 34.41971506923437,
+          "cost_usd": 0.0092799,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 323.9749979376793,
-        "cost_usd": 0.116326
+        "seconds": 337.04208828136325,
+        "cost_usd": 0.109053
       },
       "history": [
         {
@@ -5150,54 +5234,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 87.525
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 96.525
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "xhigh",
-      "score": 107.76136363636364,
+      "score": 123.99642857142857,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:28.667525+00:00",
+      "latest_at": "2026-12-30T02:54:22.485084+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 70,
-          "raw_total": 70,
+          "score": 68.5,
+          "raw_total": 68.5,
           "capped": true,
-          "seconds": 137.28892616555095,
-          "cost_usd": 0.04249375
+          "seconds": 150.48299034312367,
+          "cost_usd": 0.04722175
         },
         {
           "id": "pompeii",
-          "score": 63.63636363636363,
-          "raw_total": 63.63636363636363,
+          "score": 85.71428571428571,
+          "raw_total": 85.71428571428571,
           "capped": false,
-          "seconds": 292.4832418859005,
-          "cost_usd": 0.10490825,
-          "reward": 0.6363636363636364
+          "seconds": 292.2546251639724,
+          "cost_usd": 0.1356535,
+          "reward": 0.8571428571428571
         },
         {
           "id": "pelican",
-          "score": 65,
-          "raw_total": 65,
+          "score": 97,
+          "raw_total": 97,
           "capped": false,
-          "seconds": 101.63118088617921,
-          "cost_usd": 0.0311172
+          "seconds": 113.53002877160907,
+          "cost_usd": 0.03439815
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 43.72228068858385,
-          "cost_usd": 0.0120009,
+          "seconds": 52.57190565019846,
+          "cost_usd": 0.0141429,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 575.1256296262145,
-        "cost_usd": 0.19052
+        "seconds": 608.8395499289036,
+        "cost_usd": 0.231416
       },
       "history": [
         {
@@ -5507,54 +5595,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 107.76136363636364
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 123.99642857142857
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "max",
-      "score": 129.0375,
+      "score": 131.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:24:54.854705+00:00",
+      "latest_at": "2026-12-30T02:53:36.710399+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 69,
-          "raw_total": 100,
+          "raw_total": 93.5,
           "capped": true,
-          "seconds": 514.3279960565269,
-          "cost_usd": 0.1924496
+          "seconds": 1446.346323106438,
+          "cost_usd": 0.18433535
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 626.082003172487,
-          "cost_usd": 0.2544809,
+          "seconds": 946.7923826240003,
+          "cost_usd": 0.41086635,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 89.5,
-          "raw_total": 89.5,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 524.934305280447,
-          "cost_usd": 0.1959646
+          "seconds": 465.42643608525395,
+          "cost_usd": 0.15986245
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 57.97843050956726,
-          "cost_usd": 0.023808,
+          "seconds": 51.97254040837288,
+          "cost_usd": 0.0140575,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1723.3227350190282,
-        "cost_usd": 0.666703
+        "seconds": 2910.537682224065,
+        "cost_usd": 0.769122
       },
       "history": [
         {
@@ -5864,54 +5956,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 129.0375
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.4
         }
       ]
     },
     {
       "model": "gpt-6.1-terra",
       "effort": "ultra",
-      "score": 121.0840909090909,
+      "score": 101.90921052631579,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:45.415980+00:00",
+      "latest_at": "2026-12-30T02:54:19.062175+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 59,
-          "raw_total": 67,
+          "score": 68.5,
+          "raw_total": 68.5,
           "capped": true,
-          "seconds": 174.03021584451199,
-          "cost_usd": 0.0527746
+          "seconds": 145.68346636742353,
+          "cost_usd": 0.0468415
         },
         {
           "id": "pompeii",
-          "score": 90.9090909090909,
-          "raw_total": 90.9090909090909,
+          "score": 52.63157894736842,
+          "raw_total": 52.63157894736842,
           "capped": false,
-          "seconds": 278.1556262522936,
-          "cost_usd": 0.1104226,
-          "reward": 0.9090909090909091
+          "seconds": 285.64979872480035,
+          "cost_usd": 0.11777465,
+          "reward": 0.5263157894736842
         },
         {
           "id": "pelican",
-          "score": 99,
-          "raw_total": 99,
+          "score": 65,
+          "raw_total": 65,
           "capped": false,
-          "seconds": 102.48393912240863,
-          "cost_usd": 0.0396098
+          "seconds": 118.9297757819295,
+          "cost_usd": 0.04511335
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 40.521169140934944,
-          "cost_usd": 0.01886,
+          "seconds": 41.52030273526907,
+          "cost_usd": 0.00979925,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 595.1909503601491,
-        "cost_usd": 0.221667
+        "seconds": 591.7833436094224,
+        "cost_usd": 0.219529
       },
       "history": [
         {
@@ -6221,54 +6317,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 121.0840909090909
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 101.90921052631579
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "low",
-      "score": 128.4,
+      "score": 123.36346153846154,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:34.782021+00:00",
+      "latest_at": "2026-12-30T02:54:19.041337+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 67,
           "raw_total": 67,
           "capped": true,
-          "seconds": 183.54307427629828,
-          "cost_usd": 0.113054
+          "seconds": 163.83559695258737,
+          "cost_usd": 0.1066761
         },
         {
           "id": "pompeii",
-          "score": 96,
-          "raw_total": 96,
+          "score": 92.3076923076923,
+          "raw_total": 92.3076923076923,
           "capped": false,
-          "seconds": 187.19159416854382,
-          "cost_usd": 0.0921664,
-          "reward": 0.96
+          "seconds": 144.01795964315534,
+          "cost_usd": 0.0763382,
+          "reward": 0.9230769230769231
         },
         {
           "id": "pelican",
-          "score": 100,
-          "raw_total": 100,
+          "score": 85,
+          "raw_total": 85,
           "capped": false,
-          "seconds": 115.88543493300676,
-          "cost_usd": 0.0629346
+          "seconds": 123.83464904874563,
+          "cost_usd": 0.0711013
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 41.62313109263778,
-          "cost_usd": 0.020799,
+          "seconds": 44.97155921161175,
+          "cost_usd": 0.021347,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 528.2432344704866,
-        "cost_usd": 0.288954
+        "seconds": 476.6597648561001,
+        "cost_usd": 0.275463
       },
       "history": [
         {
@@ -6578,54 +6678,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 128.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 123.36346153846154
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "medium",
-      "score": 128.625,
+      "score": 119.92989130434782,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:57.533296+00:00",
+      "latest_at": "2026-12-30T02:54:14.645815+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 68.5,
-          "raw_total": 68.5,
+          "score": 69,
+          "raw_total": 79.5,
           "capped": true,
-          "seconds": 312.55601193010807,
-          "cost_usd": 0.2042853
+          "seconds": 390.36648324877024,
+          "cost_usd": 0.2616069
         },
         {
           "id": "pompeii",
-          "score": 96,
-          "raw_total": 96,
+          "score": 78.26086956521739,
+          "raw_total": 78.26086956521739,
           "capped": false,
-          "seconds": 230.6493474394083,
-          "cost_usd": 0.1123807,
-          "reward": 0.96
+          "seconds": 499.1260552071035,
+          "cost_usd": 0.27594,
+          "reward": 0.782608695652174
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 92.5,
+          "raw_total": 92.5,
           "capped": false,
-          "seconds": 136.02627179399133,
-          "cost_usd": 0.0704502
+          "seconds": 150.082727689296,
+          "cost_usd": 0.0870925
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 48.47404019534588,
-          "cost_usd": 0.024962,
+          "seconds": 49.00703717395663,
+          "cost_usd": 0.0244614,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 727.7056713588536,
-        "cost_usd": 0.412078
+        "seconds": 1088.5823033191264,
+        "cost_usd": 0.649101
       },
       "history": [
         {
@@ -6935,54 +7039,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 128.625
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 119.92989130434782
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "high",
-      "score": 127.63846153846154,
+      "score": 124.75384615384615,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:25:41.367973+00:00",
+      "latest_at": "2026-12-30T02:54:04.316080+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 68.5,
-          "raw_total": 68.5,
+          "score": 81,
+          "raw_total": 81,
           "capped": true,
-          "seconds": 839.7621526382864,
-          "cost_usd": 0.355221
+          "seconds": 758.8129225969315,
+          "cost_usd": 0.3054728
         },
         {
           "id": "pompeii",
-          "score": 92.3076923076923,
-          "raw_total": 92.3076923076923,
+          "score": 69.23076923076923,
+          "raw_total": 69.23076923076923,
           "capped": false,
-          "seconds": 233.34407993406057,
-          "cost_usd": 0.1480097,
-          "reward": 0.9230769230769231
+          "seconds": 359.74900956451893,
+          "cost_usd": 0.2143062,
+          "reward": 0.6923076923076923
         },
         {
           "id": "pelican",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 213.64934059977531,
-          "cost_usd": 0.1218689
+          "seconds": 281.80008532851934,
+          "cost_usd": 0.1594166
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 54.27408353611827,
-          "cost_usd": 0.0280021,
+          "seconds": 53.371924966573715,
+          "cost_usd": 0.0296927,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1341.0296567082405,
-        "cost_usd": 0.653102
+        "seconds": 1453.7339424565434,
+        "cost_usd": 0.708888
       },
       "history": [
         {
@@ -7292,6 +7400,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.63846153846154
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 124.75384615384615
         }
       ]
     },
@@ -7300,23 +7412,23 @@
       "effort": "xhigh",
       "score": 131.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:45.558666+00:00",
+      "latest_at": "2026-12-30T02:52:42.445403+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 69,
-          "raw_total": 93.5,
+          "raw_total": 82,
           "capped": true,
-          "seconds": 2787.5599645860493,
-          "cost_usd": 0.4140895
+          "seconds": 2476.2307401411235,
+          "cost_usd": 0.4312505
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 516.7778984196484,
-          "cost_usd": 0.3184108,
+          "seconds": 418.6200241483748,
+          "cost_usd": 0.2667148,
           "reward": 1
         },
         {
@@ -7324,22 +7436,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 515.3295340165496,
-          "cost_usd": 0.3025869
+          "seconds": 520.3276936635375,
+          "cost_usd": 0.3048357
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 64.17581184953451,
-          "cost_usd": 0.033121,
+          "seconds": 56.973951287567616,
+          "cost_usd": 0.031197,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 3883.843208871782,
-        "cost_usd": 1.068208
+        "seconds": 3472.1524092406034,
+        "cost_usd": 1.033998
       },
       "history": [
         {
@@ -7649,54 +7761,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 131.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.4
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "max",
-      "score": 129.6,
+      "score": 129.21818181818182,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:24:30.087567+00:00",
+      "latest_at": "2026-12-30T02:51:46.847804+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 83.5,
+          "score": 79,
+          "raw_total": 97.5,
           "capped": true,
-          "seconds": 3555.855186611414,
-          "cost_usd": 0.53506
+          "seconds": 3210.1743888258934,
+          "cost_usd": 0.5020849
         },
         {
           "id": "pompeii",
-          "score": 96,
-          "raw_total": 96,
+          "score": 81.81818181818183,
+          "raw_total": 81.81818181818183,
           "capped": false,
-          "seconds": 518.438524696976,
-          "cost_usd": 0.3357771,
-          "reward": 0.96
+          "seconds": 566.2864251621068,
+          "cost_usd": 0.3494075,
+          "reward": 0.8181818181818182
         },
         {
           "id": "pelican",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 748.0580786019564,
-          "cost_usd": 0.4433634
+          "seconds": 1561.6112960539758,
+          "cost_usd": 0.3704969
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 72.68311515450478,
-          "cost_usd": 0.036981,
+          "seconds": 79.77640419080853,
+          "cost_usd": 0.0618071,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 4895.034905064851,
-        "cost_usd": 1.351181
+        "seconds": 5417.8485142327845,
+        "cost_usd": 1.283796
       },
       "history": [
         {
@@ -8006,54 +8122,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 129.6
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 129.21818181818182
         }
       ]
     },
     {
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "score": 137.4,
+      "score": 130.725,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:33.718934+00:00",
+      "latest_at": "2026-12-30T02:52:43.986091+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 79,
-          "raw_total": 92.5,
+          "score": 69,
+          "raw_total": 80.5,
           "capped": true,
-          "seconds": 936.2777290046215,
-          "cost_usd": 0.3778574
+          "seconds": 2630.93961719051,
+          "cost_usd": 0.5137471
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 381.07928543537855,
-          "cost_usd": 0.244438,
+          "seconds": 656.4493008293211,
+          "cost_usd": 0.4340103,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 100,
-          "raw_total": 100,
+          "score": 97,
+          "raw_total": 97,
           "capped": false,
-          "seconds": 603.7421310096979,
-          "cost_usd": 0.3672324
+          "seconds": 391.7148520797491,
+          "cost_usd": 0.2333181
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 65.33122518286109,
-          "cost_usd": 0.0353917,
+          "seconds": 60.87414035573602,
+          "cost_usd": 0.0315033,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1986.430370632559,
-        "cost_usd": 1.02492
+        "seconds": 3739.9779104553163,
+        "cost_usd": 1.212579
       },
       "history": [
         {
@@ -8363,54 +8483,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 137.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 130.725
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "low",
-      "score": 127.35,
+      "score": 108.825,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:54.448284+00:00",
+      "latest_at": "2026-12-30T02:54:43.464463+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 68.5,
-          "raw_total": 68.5,
+          "score": 70,
+          "raw_total": 70,
           "capped": true,
-          "seconds": 171.794268976897,
-          "cost_usd": 0.639152
+          "seconds": 224.19171637669206,
+          "cost_usd": 0.702322
         },
         {
           "id": "pompeii",
-          "score": 91.66666666666666,
-          "raw_total": 91.66666666666666,
+          "score": 50,
+          "raw_total": 50,
           "capped": false,
-          "seconds": 356.0770566686988,
-          "cost_usd": 0.958408,
-          "reward": 0.9166666666666666
+          "seconds": 245.69589626416564,
+          "cost_usd": 0.81487,
+          "reward": 0.5
         },
         {
           "id": "pelican",
-          "score": 100,
-          "raw_total": 100,
+          "score": 97,
+          "raw_total": 97,
           "capped": false,
-          "seconds": 118.23100809380412,
-          "cost_usd": 0.348181
+          "seconds": 105.67771724611521,
+          "cost_usd": 0.343019
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 32.82359942421317,
-          "cost_usd": 0.110062,
+          "seconds": 41.570440620183945,
+          "cost_usd": 0.096101,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 678.9259331636131,
-        "cost_usd": 2.055803
+        "seconds": 617.1357705071568,
+        "cost_usd": 1.956312
       },
       "history": [
         {
@@ -8716,54 +8840,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.35
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 108.825
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "medium",
-      "score": 112.425,
+      "score": 112.17954545454545,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:23.773072+00:00",
+      "latest_at": "2026-12-30T02:54:19.667713+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 93.5,
+          "score": 79,
+          "raw_total": 87.5,
           "capped": true,
-          "seconds": 242.19776006042957,
-          "cost_usd": 0.883978
+          "seconds": 209.04280005767941,
+          "cost_usd": 0.757002
         },
         {
           "id": "pompeii",
-          "score": 58.333333333333336,
-          "raw_total": 58.333333333333336,
+          "score": 45.45454545454545,
+          "raw_total": 45.45454545454545,
           "capped": false,
-          "seconds": 215.2422835305333,
-          "cost_usd": 0.541113,
-          "reward": 0.5833333333333334
+          "seconds": 360.04424925521016,
+          "cost_usd": 0.855856,
+          "reward": 0.45454545454545453
         },
         {
           "id": "pelican",
-          "score": 99,
-          "raw_total": 99,
+          "score": 97,
+          "raw_total": 97,
           "capped": false,
-          "seconds": 142.18907944858074,
-          "cost_usd": 0.388981
+          "seconds": 120.6794915124774,
+          "cost_usd": 0.422669
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 38.87166053801775,
-          "cost_usd": 0.08586,
+          "seconds": 40.82121184468269,
+          "cost_usd": 0.073698,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 638.5007835775614,
-        "cost_usd": 1.899932
+        "seconds": 730.5877526700497,
+        "cost_usd": 2.109225
       },
       "history": [
         {
@@ -9069,54 +9197,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 112.425
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 112.17954545454545
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "high",
-      "score": 127.93846153846154,
+      "score": 131.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:04.982020+00:00",
+      "latest_at": "2026-12-30T02:54:27.276016+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 69,
-          "raw_total": 91.5,
+          "raw_total": 84.5,
           "capped": true,
-          "seconds": 368.91153476014733,
-          "cost_usd": 1.204006
+          "seconds": 343.60578364878893,
+          "cost_usd": 1.35452
         },
         {
           "id": "pompeii",
-          "score": 92.3076923076923,
-          "raw_total": 92.3076923076923,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 275.30778659135103,
-          "cost_usd": 0.878697,
-          "reward": 0.9230769230769231
+          "seconds": 278.2494130395353,
+          "cost_usd": 0.750476,
+          "reward": 1
         },
         {
           "id": "pelican",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 164.38886953145266,
-          "cost_usd": 0.560105
+          "seconds": 197.8403057679534,
+          "cost_usd": 0.552461
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 55.077199436724186,
-          "cost_usd": 0.132238,
+          "seconds": 78.04199672862887,
+          "cost_usd": 0.20872,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 863.6853903196752,
-        "cost_usd": 2.775046
+        "seconds": 897.7374991849065,
+        "cost_usd": 2.866177
       },
       "history": [
         {
@@ -9422,54 +9554,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 127.93846153846154
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.4
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "xhigh",
-      "score": 137.175,
+      "score": 137.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:25:50.499124+00:00",
+      "latest_at": "2026-12-30T02:53:50.373684+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 79,
-          "raw_total": 95,
+          "raw_total": 83.5,
           "capped": true,
-          "seconds": 4068.5613126456738,
-          "cost_usd": 2.263279
+          "seconds": 2420.56165670231,
+          "cost_usd": 2.01138
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 314.0397279448807,
-          "cost_usd": 0.986089,
+          "seconds": 354.7244412191212,
+          "cost_usd": 1.505812,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 99,
-          "raw_total": 99,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 458.92490204423666,
-          "cost_usd": 1.547942
+          "seconds": 362.9625060111284,
+          "cost_usd": 1.138144
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 55.47419356927276,
-          "cost_usd": 0.147688,
+          "seconds": 61.02365518733859,
+          "cost_usd": 0.148828,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 4897.000136204064,
-        "cost_usd": 4.944998
+        "seconds": 3199.272259119898,
+        "cost_usd": 4.804164
       },
       "history": [
         {
@@ -9775,54 +9911,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 137.175
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 137.4
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "max",
-      "score": 137.4,
+      "score": 131.0625,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:25:06.295403+00:00",
+      "latest_at": "2026-12-30T02:53:57.325175+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 79,
-          "raw_total": 94,
+          "score": 69,
+          "raw_total": 90.5,
           "capped": true,
-          "seconds": 3210.7138152867556,
-          "cost_usd": 3.009746
+          "seconds": 810.3633832000196,
+          "cost_usd": 2.572999
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 443.92015678435564,
-          "cost_usd": 1.365805,
+          "seconds": 396.51453752070665,
+          "cost_usd": 1.426099,
           "reward": 1
         },
         {
           "id": "pelican",
-          "score": 100,
-          "raw_total": 100,
+          "score": 98.5,
+          "raw_total": 98.5,
           "capped": false,
-          "seconds": 578.737712174654,
-          "cost_usd": 1.90667
+          "seconds": 1247.4666998460889,
+          "cost_usd": 2.12455
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 60.523556370288134,
-          "cost_usd": 0.201492,
+          "seconds": 77.97632305696607,
+          "cost_usd": 0.196131,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 4293.895240616053,
-        "cost_usd": 6.483713
+        "seconds": 2532.320943623781,
+        "cost_usd": 6.319779
       },
       "history": [
         {
@@ -10128,31 +10268,35 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 137.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 131.0625
         }
       ]
     },
     {
       "model": "gpt-6-astra",
       "effort": "ultra",
-      "score": 131.4,
+      "score": 137.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:25:41.191418+00:00",
+      "latest_at": "2026-12-30T02:52:39.188259+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 86,
+          "score": 79,
+          "raw_total": 84.5,
           "capped": true,
-          "seconds": 2236.242040246725,
-          "cost_usd": 2.483885
+          "seconds": 3429.54459002614,
+          "cost_usd": 2.128023
         },
         {
           "id": "pompeii",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 351.30814373865724,
-          "cost_usd": 1.234047,
+          "seconds": 692.9500849992037,
+          "cost_usd": 1.933848,
           "reward": 1
         },
         {
@@ -10160,22 +10304,22 @@
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 366.662385456264,
-          "cost_usd": 1.269527
+          "seconds": 444.8736543357372,
+          "cost_usd": 1.488697
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 62.675864055752754,
-          "cost_usd": 0.14481,
+          "seconds": 50.471233669668436,
+          "cost_usd": 0.124417,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 3016.888433497399,
-        "cost_usd": 5.132269
+        "seconds": 4617.83956303075,
+        "cost_usd": 5.674985
       },
       "history": [
         {
@@ -10481,54 +10625,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 131.4
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 137.4
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "low",
-      "score": 90.0375,
+      "score": 90.4875,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:09.747459+00:00",
+      "latest_at": "2026-12-30T02:54:19.686202+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 58.5,
-          "raw_total": 58.5,
+          "score": 64.5,
+          "raw_total": 64.5,
           "capped": true,
-          "seconds": 144.68862856179476,
-          "cost_usd": 0.1091394
+          "seconds": 139.01718321815133,
+          "cost_usd": 0.1079776
         },
         {
           "id": "pompeii",
           "score": 33.33333333333333,
           "raw_total": 33.33333333333333,
           "capped": false,
-          "seconds": 62.474322486668825,
-          "cost_usd": 0.058971,
+          "seconds": 85.67627714946866,
+          "cost_usd": 0.0712264,
           "reward": 0.3333333333333333
         },
         {
           "id": "pelican",
-          "score": 77.5,
-          "raw_total": 77.5,
+          "score": 63.5,
+          "raw_total": 63.5,
           "capped": false,
-          "seconds": 85.37723225727677,
-          "cost_usd": 0.0542664
+          "seconds": 89.48280642554164,
+          "cost_usd": 0.0631348
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 45.92427882552147,
-          "cost_usd": 0.0283136,
+          "seconds": 56.37130065262318,
+          "cost_usd": 0.02623,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 338.4644621312618,
-        "cost_usd": 0.25069
+        "seconds": 370.5475674457848,
+        "cost_usd": 0.268569
       },
       "history": [
         {
@@ -10834,54 +10982,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 90.0375
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 90.4875
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "medium",
-      "score": 90.86785714285715,
+      "score": 96.525,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:24:58.565643+00:00",
+      "latest_at": "2026-12-30T02:53:36.416179+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 53.5,
-          "raw_total": 53.5,
+          "score": 69,
+          "raw_total": 75.5,
           "capped": true,
-          "seconds": 235.65143990144134,
-          "cost_usd": 0.1723656
+          "seconds": 300.00499545410275,
+          "cost_usd": 0.2185502
         },
         {
           "id": "pompeii",
-          "score": 38.095238095238095,
-          "raw_total": 38.095238095238095,
+          "score": 40,
+          "raw_total": 40,
           "capped": false,
-          "seconds": 218.209532674402,
-          "cost_usd": 0.1801754,
-          "reward": 0.38095238095238093
+          "seconds": 325.40523631870747,
+          "cost_usd": 0.2764962,
+          "reward": 0.4
         },
         {
           "id": "pelican",
-          "score": 85,
-          "raw_total": 85,
+          "score": 65,
+          "raw_total": 65,
           "capped": false,
-          "seconds": 182.5425824150443,
-          "cost_usd": 0.1277076
+          "seconds": 109.37789015099406,
+          "cost_usd": 0.073489
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 57.42573005706072,
-          "cost_usd": 0.0488524,
+          "seconds": 50.171905629336834,
+          "cost_usd": 0.0321434,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 693.8292850479484,
-        "cost_usd": 0.529101
+        "seconds": 784.9600275531411,
+        "cost_usd": 0.600679
       },
       "history": [
         {
@@ -11187,54 +11339,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 90.86785714285715
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 96.525
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "high",
-      "score": 114.36136363636363,
+      "score": 93.63552631578948,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:25:11.984113+00:00",
+      "latest_at": "2026-12-30T02:54:30.883741+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 81,
+          "score": 58.5,
+          "raw_total": 58.5,
           "capped": true,
-          "seconds": 318.8565048351884,
-          "cost_usd": 0.2631648
+          "seconds": 269.6469299197197,
+          "cost_usd": 0.1927164
         },
         {
           "id": "pompeii",
-          "score": 63.63636363636363,
-          "raw_total": 63.63636363636363,
+          "score": 31.57894736842105,
+          "raw_total": 31.57894736842105,
           "capped": false,
-          "seconds": 640.293186314404,
-          "cost_usd": 0.7107432,
-          "reward": 0.6363636363636364
+          "seconds": 421.648419637233,
+          "cost_usd": 0.3871398,
+          "reward": 0.3157894736842105
         },
         {
           "id": "pelican",
           "score": 97,
           "raw_total": 97,
           "capped": false,
-          "seconds": 219.45305494591594,
-          "cost_usd": 0.156054
+          "seconds": 185.68745573237538,
+          "cost_usd": 0.1422342
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 52.72480284050107,
-          "cost_usd": 0.04439,
+          "seconds": 69.32298615202308,
+          "cost_usd": 0.0490682,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1231.3275489360094,
-        "cost_usd": 1.174352
+        "seconds": 946.3057914413512,
+        "cost_usd": 0.771159
       },
       "history": [
         {
@@ -11540,54 +11696,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 114.36136363636363
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 93.63552631578948
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "xhigh",
-      "score": 120.94239130434782,
+      "score": 107.4,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:24:30.615314+00:00",
+      "latest_at": "2026-12-30T02:51:43.542645+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 78,
+          "score": 59,
+          "raw_total": 68.5,
           "capped": true,
-          "seconds": 338.7084176503122,
-          "cost_usd": 0.254676
+          "seconds": 399.93890492618084,
+          "cost_usd": 0.3426824
         },
         {
           "id": "pompeii",
-          "score": 78.26086956521739,
-          "raw_total": 78.26086956521739,
+          "score": 60,
+          "raw_total": 60,
           "capped": false,
-          "seconds": 542.7121967934072,
-          "cost_usd": 0.5642398,
-          "reward": 0.782608695652174
+          "seconds": 809.8614931181073,
+          "cost_usd": 1.0015364,
+          "reward": 0.6
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 318.61052709817886,
-          "cost_usd": 0.2484456
+          "seconds": 173.48565593734384,
+          "cost_usd": 0.1339656
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 70.07667170837522,
-          "cost_usd": 0.038064,
+          "seconds": 61.82411205023527,
+          "cost_usd": 0.0377616,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1270.1078132502735,
-        "cost_usd": 1.105425
+        "seconds": 1445.1101660318673,
+        "cost_usd": 1.515946
       },
       "history": [
         {
@@ -11893,54 +12053,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 120.94239130434782
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 107.4
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "max",
-      "score": 99.93552631578947,
+      "score": 118.11428571428571,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:23:14.861051+00:00",
+      "latest_at": "2026-12-30T02:52:45.826526+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 69,
-          "raw_total": 79.5,
+          "score": 79,
+          "raw_total": 81,
           "capped": true,
-          "seconds": 507.3785056360066,
-          "cost_usd": 0.4311106
+          "seconds": 500.34002812951803,
+          "cost_usd": 0.435775
         },
         {
           "id": "pompeii",
-          "score": 31.57894736842105,
-          "raw_total": 31.57894736842105,
+          "score": 57.14285714285714,
+          "raw_total": 57.14285714285714,
           "capped": false,
-          "seconds": 825.8689931444824,
-          "cost_usd": 0.912707,
-          "reward": 0.3157894736842105
+          "seconds": 1088.6837379336357,
+          "cost_usd": 1.3526916,
+          "reward": 0.5714285714285714
         },
         {
           "id": "pelican",
-          "score": 97,
-          "raw_total": 97,
+          "score": 100,
+          "raw_total": 100,
           "capped": false,
-          "seconds": 482.9748957939446,
-          "cost_usd": 0.4259284
+          "seconds": 401.1136785671115,
+          "cost_usd": 0.3364512
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 63.62561799958348,
-          "cost_usd": 0.0392976,
+          "seconds": 59.922950983047485,
+          "cost_usd": 0.0360376,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1879.848012574017,
-        "cost_usd": 1.809044
+        "seconds": 2050.0603956133127,
+        "cost_usd": 2.160955
       },
       "history": [
         {
@@ -12246,54 +12410,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 99.93552631578947
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 118.11428571428571
         }
       ]
     },
     {
       "model": "gpt-6-sol",
       "effort": "ultra",
-      "score": 100.77236842105263,
+      "score": 120.64239130434783,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:25:28.218349+00:00",
+      "latest_at": "2026-12-30T02:51:42.988198+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 62.5,
-          "raw_total": 62.5,
+          "score": 68.5,
+          "raw_total": 68.5,
           "capped": true,
-          "seconds": 434.269723135978,
-          "cost_usd": 0.3622094
+          "seconds": 482.62540540471673,
+          "cost_usd": 0.3932906
         },
         {
           "id": "pompeii",
-          "score": 42.10526315789473,
-          "raw_total": 42.10526315789473,
+          "score": 78.26086956521739,
+          "raw_total": 78.26086956521739,
           "capped": false,
-          "seconds": 1036.9717308990657,
-          "cost_usd": 1.1689658,
-          "reward": 0.42105263157894735
+          "seconds": 752.612654030323,
+          "cost_usd": 0.7430578,
+          "reward": 0.782608695652174
         },
         {
           "id": "pelican",
           "score": 97,
           "raw_total": 97,
           "capped": false,
-          "seconds": 481.5761156156659,
-          "cost_usd": 0.4539658
+          "seconds": 319.85628494620323,
+          "cost_usd": 0.2441006
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 71.78302526473999,
-          "cost_usd": 0.043779,
+          "seconds": 75.52623515948653,
+          "cost_usd": 0.045693,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 2024.6005949154496,
-        "cost_usd": 2.02892
+        "seconds": 1630.6205795407295,
+        "cost_usd": 1.426142
       },
       "history": [
         {
@@ -12599,54 +12767,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 100.77236842105263
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 120.64239130434783
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "low",
-      "score": 46.75,
+      "score": 60.7875,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:27:24.244345+00:00",
+      "latest_at": "2026-12-30T02:54:45.084700+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 42.5,
-          "raw_total": 42.5,
+          "score": 52.5,
+          "raw_total": 52.5,
           "capped": true,
-          "seconds": 110.887579806149,
-          "cost_usd": 0.00438554
+          "seconds": 88.77628936246037,
+          "cost_usd": 0.0035447
         },
         {
           "id": "pompeii",
-          "score": 22.22222222222222,
-          "raw_total": 22.22222222222222,
+          "score": 33.33333333333333,
+          "raw_total": 33.33333333333333,
           "capped": false,
-          "seconds": 64.2301608659327,
-          "cost_usd": 0.0029405,
-          "reward": 0.2222222222222222
+          "seconds": 45.00649996846914,
+          "cost_usd": 0.00292558,
+          "reward": 0.3333333333333333
         },
         {
           "id": "pelican",
-          "score": 50,
-          "raw_total": 50,
+          "score": 63.5,
+          "raw_total": 63.5,
           "capped": false,
-          "seconds": 81.32976236194372,
-          "cost_usd": 0.00283615
+          "seconds": 79.87559814751148,
+          "cost_usd": 0.00287891
         },
         {
           "id": "candy",
           "score": 0,
           "raw_total": 0,
           "capped": false,
-          "seconds": 26.519301291555166,
-          "cost_usd": 0.00027473,
+          "seconds": 17.66797846928239,
+          "cost_usd": 0.0012296,
           "correct": false
         }
       ],
       "totals": {
-        "seconds": 282.9668043255806,
-        "cost_usd": 0.010437
+        "seconds": 231.3263659477234,
+        "cost_usd": 0.010579
       },
       "history": [
         {
@@ -12952,54 +13124,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 46.75
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 60.7875
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "medium",
-      "score": 80.89285714285714,
+      "score": 55.225,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:42.169792+00:00",
+      "latest_at": "2026-12-30T02:51:15.062095+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 50,
-          "raw_total": 50,
+          "score": 51,
+          "raw_total": 51,
           "capped": true,
-          "seconds": 111.53343123942614,
-          "cost_usd": 0.00407527
+          "seconds": 96.5773260332644,
+          "cost_usd": 0.00387887
         },
         {
           "id": "pompeii",
-          "score": 38.095238095238095,
-          "raw_total": 38.095238095238095,
+          "score": 22.22222222222222,
+          "raw_total": 22.22222222222222,
           "capped": false,
-          "seconds": 81.52681097388268,
-          "cost_usd": 0.00382344,
-          "reward": 0.38095238095238093
+          "seconds": 47.97245309129357,
+          "cost_usd": 0.00247593,
+          "reward": 0.2222222222222222
         },
         {
           "id": "pelican",
-          "score": 50,
-          "raw_total": 50,
+          "score": 65,
+          "raw_total": 65,
           "capped": false,
-          "seconds": 80.63021986186504,
-          "cost_usd": 0.00332415
+          "seconds": 95.577576354146,
+          "cost_usd": 0.00344251
         },
         {
           "id": "candy",
-          "score": 100,
-          "raw_total": 100,
+          "score": 0,
+          "raw_total": 0,
           "capped": false,
-          "seconds": 67.27518890053034,
-          "cost_usd": 0.00132473,
-          "correct": true
+          "seconds": 16.667560886591673,
+          "cost_usd": 0.00051488,
+          "correct": false
         }
       ],
       "totals": {
-        "seconds": 340.9656509757042,
-        "cost_usd": 0.012548
+        "seconds": 256.79491636529565,
+        "cost_usd": 0.010312
       },
       "history": [
         {
@@ -13305,54 +13481,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 80.89285714285714
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 55.225
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "high",
-      "score": 85.21607142857142,
+      "score": 87.0375,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:24:29.928741+00:00",
+      "latest_at": "2026-12-30T02:53:19.570689+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 45,
-          "raw_total": 45,
+          "score": 53.5,
+          "raw_total": 53.5,
           "capped": true,
-          "seconds": 113.08281104639173,
-          "cost_usd": 0.00420891
+          "seconds": 131.58115331828594,
+          "cost_usd": 0.00505671
         },
         {
           "id": "pompeii",
-          "score": 47.61904761904761,
-          "raw_total": 47.61904761904761,
+          "score": 33.33333333333333,
+          "raw_total": 33.33333333333333,
           "capped": false,
-          "seconds": 106.83330545201898,
-          "cost_usd": 0.00408113,
-          "reward": 0.47619047619047616
+          "seconds": 81.92744418233633,
+          "cost_usd": 0.00350915,
+          "reward": 0.3333333333333333
         },
         {
           "id": "pelican",
-          "score": 63.5,
-          "raw_total": 63.5,
+          "score": 77.5,
+          "raw_total": 77.5,
           "capped": false,
-          "seconds": 92.13337820023298,
-          "cost_usd": 0.00348035
+          "seconds": 80.52528898790479,
+          "cost_usd": 0.00330061
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 60.87703508511186,
-          "cost_usd": 0.00172438,
+          "seconds": 40.219464994966984,
+          "cost_usd": 0.0018166,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 372.92652978375554,
-        "cost_usd": 0.013495
+        "seconds": 334.25335148349404,
+        "cost_usd": 0.013683
       },
       "history": [
         {
@@ -13658,54 +13838,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 85.21607142857142
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 87.0375
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "xhigh",
-      "score": 86.80147058823529,
+      "score": 68.48486842105262,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:22:51.080156+00:00",
+      "latest_at": "2026-12-30T02:50:56.077702+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 47.5,
-          "raw_total": 47.5,
+          "score": 61,
+          "raw_total": 61,
           "capped": true,
-          "seconds": 257.1026780344546,
-          "cost_usd": 0.00907299
+          "seconds": 223.69278238341212,
+          "cost_usd": 0.00798661
         },
         {
           "id": "pompeii",
-          "score": 47.05882352941176,
-          "raw_total": 47.05882352941176,
+          "score": 42.10526315789473,
+          "raw_total": 42.10526315789473,
           "capped": false,
-          "seconds": 827.7084037512541,
-          "cost_usd": 0.03603624,
-          "reward": 0.47058823529411764
+          "seconds": 1088.9516793377697,
+          "cost_usd": 0.0317478,
+          "reward": 0.42105263157894735
         },
         {
           "id": "pelican",
-          "score": 65,
-          "raw_total": 65,
+          "score": 57.5,
+          "raw_total": 57.5,
           "capped": false,
-          "seconds": 143.19287037849426,
-          "cost_usd": 0.00463523
+          "seconds": 117.83050672709942,
+          "cost_usd": 0.00386282
         },
         {
           "id": "candy",
-          "score": 100,
-          "raw_total": 100,
+          "score": 0,
+          "raw_total": 0,
           "capped": false,
-          "seconds": 73.32790704071522,
-          "cost_usd": 0.00235792,
-          "correct": true
+          "seconds": 56.170989368110895,
+          "cost_usd": 0.00192142,
+          "correct": false
         }
       ],
       "totals": {
-        "seconds": 1301.3318592049181,
-        "cost_usd": 0.052102
+        "seconds": 1486.6459578163922,
+        "cost_usd": 0.045519
       },
       "history": [
         {
@@ -14011,54 +14195,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 86.80147058823529
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 68.48486842105262
         }
       ]
     },
     {
       "model": "gpt-6-luna",
       "effort": "max",
-      "score": 91.70921052631579,
+      "score": 84.225,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:04.635575+00:00",
+      "latest_at": "2026-12-30T02:49:28.776211+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 59,
-          "raw_total": 60,
+          "score": 53.5,
+          "raw_total": 53.5,
           "capped": true,
-          "seconds": 368.314286891371,
-          "cost_usd": 0.01285301
+          "seconds": 310.4016259610653,
+          "cost_usd": 0.01117174
         },
         {
           "id": "pompeii",
-          "score": 52.63157894736842,
-          "raw_total": 52.63157894736842,
+          "score": 33.33333333333333,
+          "raw_total": 33.33333333333333,
           "capped": false,
-          "seconds": 701.0528596639633,
-          "cost_usd": 0.02617546,
-          "reward": 0.5263157894736842
+          "seconds": 1596.1107131019235,
+          "cost_usd": 0.05114052,
+          "reward": 0.3333333333333333
         },
         {
           "id": "pelican",
-          "score": 45,
-          "raw_total": 45,
+          "score": 65,
+          "raw_total": 65,
           "capped": false,
-          "seconds": 162.5428794361651,
-          "cost_usd": 0.00548442
+          "seconds": 167.02000158280134,
+          "cost_usd": 0.00640911
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 94.53618771582842,
-          "cost_usd": 0.0033441,
+          "seconds": 98.77751300111413,
+          "cost_usd": 0.0034501,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1326.4462137073278,
-        "cost_usd": 0.047857
+        "seconds": 2172.3098536469042,
+        "cost_usd": 0.072171
       },
       "history": [
         {
@@ -14364,54 +14552,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 91.70921052631579
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 84.225
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "low",
-      "score": 72.64411764705882,
+      "score": 71.37573529411765,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:19.984067+00:00",
+      "latest_at": "2026-12-30T02:53:19.573637+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 56,
-          "raw_total": 56,
+          "score": 47.5,
+          "raw_total": 47.5,
           "capped": true,
-          "seconds": 81.62779668718576,
-          "cost_usd": 0.00604162
+          "seconds": 95.87788360565901,
+          "cost_usd": 0.00707884
         },
         {
           "id": "pompeii",
-          "score": 11.76470588235294,
-          "raw_total": 11.76470588235294,
+          "score": 23.52941176470588,
+          "raw_total": 23.52941176470588,
           "capped": false,
-          "seconds": 105.99002034962177,
-          "cost_usd": 0.00652508,
-          "reward": 0.11764705882352941
+          "seconds": 102.72867099940777,
+          "cost_usd": 0.00910906,
+          "reward": 0.23529411764705882
         },
         {
           "id": "pelican",
-          "score": 50,
-          "raw_total": 50,
+          "score": 43.5,
+          "raw_total": 43.5,
           "capped": false,
-          "seconds": 71.01279570907354,
-          "cost_usd": 0.00528058
+          "seconds": 89.12584832310677,
+          "cost_usd": 0.00684438
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 58.374279126524925,
-          "cost_usd": 0.00384286,
+          "seconds": 36.11895290762186,
+          "cost_usd": 0.00215948,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 317.004891872406,
-        "cost_usd": 0.02169
+        "seconds": 323.8513558357954,
+        "cost_usd": 0.025192
       },
       "history": [
         {
@@ -14717,54 +14909,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 72.64411764705882
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 71.37573529411765
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "medium",
-      "score": 92.9375,
+      "score": 63.75,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:26:06.138982+00:00",
+      "latest_at": "2026-12-30T02:51:39.015414+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 62.5,
-          "raw_total": 62.5,
+          "score": 50,
+          "raw_total": 50,
           "capped": true,
-          "seconds": 164.53994683548808,
-          "cost_usd": 0.01018512
+          "seconds": 110.32740573585033,
+          "cost_usd": 0.01063488
         },
         {
           "id": "pompeii",
-          "score": 44.44444444444444,
-          "raw_total": 44.44444444444444,
+          "score": 12.5,
+          "raw_total": 12.5,
           "capped": false,
-          "seconds": 254.4999783039093,
-          "cost_usd": 0.0224528,
-          "reward": 0.4444444444444444
+          "seconds": 167.13642828166485,
+          "cost_usd": 0.01706078,
+          "reward": 0.125
         },
         {
           "id": "pelican",
-          "score": 57.5,
-          "raw_total": 57.5,
+          "score": 25,
+          "raw_total": 25,
           "capped": false,
-          "seconds": 83.6784794703126,
-          "cost_usd": 0.00723842
+          "seconds": 116.9832210354507,
+          "cost_usd": 0.00766376
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 67.37762492522597,
-          "cost_usd": 0.0040526,
+          "seconds": 53.007310185581446,
+          "cost_usd": 0.0045758,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 570.096029534936,
-        "cost_usd": 0.043929
+        "seconds": 447.4543652385473,
+        "cost_usd": 0.039935
       },
       "history": [
         {
@@ -15070,54 +15266,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 92.9375
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 63.75
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "high",
-      "score": 83.00735294117646,
+      "score": 89.12171052631578,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:23:17.803454+00:00",
+      "latest_at": "2026-12-30T02:52:47.012659+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 50,
-          "raw_total": 50,
+          "score": 57.5,
+          "raw_total": 57.5,
           "capped": true,
-          "seconds": 256.6014933101833,
-          "cost_usd": 0.02196886
+          "seconds": 201.8417514078319,
+          "cost_usd": 0.01876548
         },
         {
           "id": "pompeii",
-          "score": 35.294117647058826,
-          "raw_total": 35.294117647058826,
+          "score": 52.63157894736842,
+          "raw_total": 52.63157894736842,
           "capped": false,
-          "seconds": 794.1729855053127,
-          "cost_usd": 0.0928836,
-          "reward": 0.35294117647058826
+          "seconds": 938.605365537107,
+          "cost_usd": 0.15335168,
+          "reward": 0.5263157894736842
         },
         {
           "id": "pelican",
-          "score": 65,
-          "raw_total": 65,
+          "score": 37.5,
+          "raw_total": 37.5,
           "capped": false,
-          "seconds": 130.94004279002547,
-          "cost_usd": 0.01071092
+          "seconds": 141.38229680806398,
+          "cost_usd": 0.0104094
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 65.62683924287558,
-          "cost_usd": 0.0054134,
+          "seconds": 89.72690822556615,
+          "cost_usd": 0.0053882,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1247.341360848397,
-        "cost_usd": 0.130977
+        "seconds": 1371.556321978569,
+        "cost_usd": 0.187915
       },
       "history": [
         {
@@ -15423,54 +15623,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 83.00735294117646
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 89.12171052631578
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "xhigh",
-      "score": 84,
+      "score": 85.02236842105263,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:18:25.576121+00:00",
+      "latest_at": "2026-12-30T02:47:47.463494+00:00",
       "tasks": [
         {
           "id": "combined",
-          "score": 56,
-          "raw_total": 56,
+          "score": 53.5,
+          "raw_total": 53.5,
           "capped": true,
-          "seconds": 342.96455512568355,
-          "cost_usd": 0.02859482
+          "seconds": 311.1040023639798,
+          "cost_usd": 0.02914566
         },
         {
           "id": "pompeii",
-          "score": 37.5,
-          "raw_total": 37.5,
+          "score": 42.10526315789473,
+          "raw_total": 42.10526315789473,
           "capped": false,
-          "seconds": 1258.383298136294,
-          "cost_usd": 0.1756576,
-          "reward": 0.375
+          "seconds": 1594.873871486634,
+          "cost_usd": 0.28305664,
+          "reward": 0.42105263157894735
         },
         {
           "id": "pelican",
-          "score": 49,
-          "raw_total": 49,
+          "score": 51,
+          "raw_total": 51,
           "capped": false,
-          "seconds": 146.8390571810305,
-          "cost_usd": 0.01231308
+          "seconds": 186.13629099354148,
+          "cost_usd": 0.01367088
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 107.73137110471725,
-          "cost_usd": 0.00814716,
+          "seconds": 98.01365890726447,
+          "cost_usd": 0.00781356,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 1855.9182815477252,
-        "cost_usd": 0.224713
+        "seconds": 2190.12782375142,
+        "cost_usd": 0.333687
       },
       "history": [
         {
@@ -15776,54 +15980,58 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 84
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 85.02236842105263
         }
       ]
     },
     {
       "model": "gpt-5.6-luna",
       "effort": "max",
-      "score": 91.67647058823529,
+      "score": 85.725,
       "score_status": "complete",
-      "latest_at": "2026-12-29T02:12:24.891388+00:00",
+      "latest_at": "2026-12-30T02:51:29.132715+00:00",
       "tasks": [
         {
           "id": "combined",
           "score": 56,
           "raw_total": 56,
           "capped": true,
-          "seconds": 450.52618597075343,
-          "cost_usd": 0.03990122
+          "seconds": 358.8114946745336,
+          "cost_usd": 0.03383816
         },
         {
           "id": "pompeii",
-          "score": 47.05882352941176,
-          "raw_total": 47.05882352941176,
+          "score": 33.33333333333333,
+          "raw_total": 33.33333333333333,
           "capped": false,
-          "seconds": 3455.3883139826357,
-          "cost_usd": 0.47236936,
-          "reward": 0.47058823529411764
+          "seconds": 2704.1437417194247,
+          "cost_usd": 0.47299204,
+          "reward": 0.3333333333333333
         },
         {
           "id": "pelican",
-          "score": 64,
-          "raw_total": 64,
+          "score": 65,
+          "raw_total": 65,
           "capped": false,
-          "seconds": 198.04428965970874,
-          "cost_usd": 0.01647122
+          "seconds": 196.74317963421345,
+          "cost_usd": 0.01589372
         },
         {
           "id": "candy",
           "score": 100,
           "raw_total": 100,
           "capped": false,
-          "seconds": 86.7845852561295,
-          "cost_usd": 0.0065426,
+          "seconds": 151.2347913943231,
+          "cost_usd": 0.010787,
           "correct": true
         }
       ],
       "totals": {
-        "seconds": 4190.743374869227,
-        "cost_usd": 0.535284
+        "seconds": 3410.933207422495,
+        "cost_usd": 0.533511
       },
       "history": [
         {
@@ -16129,6 +16337,10 @@
         {
           "at": "2026-12-29T03:21:24.347230+00:00",
           "score": 91.67647058823529
+        },
+        {
+          "at": "2026-12-30T02:56:40.527621+00:00",
+          "score": 85.725
         }
       ]
     }
@@ -16594,6 +16806,12 @@
       "id": "codex-four-repeat-oauth-20261229",
       "label": "2026-12-29",
       "completed_at": "2026-12-29T03:21:24.347230+00:00",
+      "points": 53
+    },
+    {
+      "id": "codex-four-repeat-oauth-20261230",
+      "label": "2026-12-30",
+      "completed_at": "2026-12-30T02:56:40.527621+00:00",
       "points": 53
     }
   ]

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:29:39.760Z",
-  "checked_at": "2026-12-29T07:29:39.760Z",
+  "generated_at": "2026-12-30T06:55:25.831Z",
+  "checked_at": "2026-12-30T06:55:25.831Z",
   "window": "rolling_24h",
   "window_hours": 24,
-  "source_updated_at": "2026-12-29T07:28:42.576Z",
+  "source_updated_at": "2026-12-30T06:50:40.718Z",
   "timezone": "Asia/Shanghai",
   "total_slots": 68,
   "ratings": [
@@ -13,24 +13,32 @@
       "model": "gpt-6.2-astra",
       "effort": "max",
       "label": "GPT-6.2 Astra max",
-      "average": 10,
-      "count": 1
+      "average": 9.3,
+      "count": 3
     },
     {
       "id": "gpt-6.2-sol-ultra",
       "model": "gpt-6.2-sol",
       "effort": "ultra",
       "label": "GPT-6.2 Sol ultra",
-      "average": 9.2,
-      "count": 5
+      "average": 8.2,
+      "count": 9
     },
     {
-      "id": "gpt-6.2-sol-max",
+      "id": "gpt-6.2-sol-high",
       "model": "gpt-6.2-sol",
-      "effort": "max",
-      "label": "GPT-6.2 Sol max",
-      "average": 8.3,
-      "count": 8
+      "effort": "high",
+      "label": "GPT-6.2 Sol high",
+      "average": 8,
+      "count": 2
+    },
+    {
+      "id": "gpt-6-astra-medium",
+      "model": "gpt-6-astra",
+      "effort": "medium",
+      "label": "GPT-6 Astra medium",
+      "average": 8,
+      "count": 1
     },
     {
       "id": "gpt-6.1-terra-low",
@@ -41,12 +49,36 @@
       "count": 1
     },
     {
+      "id": "gpt-6.2-sol-low",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "label": "GPT-6.2 Sol low",
+      "average": 8,
+      "count": 1
+    },
+    {
+      "id": "gpt-6.2-sol-max",
+      "model": "gpt-6.2-sol",
+      "effort": "max",
+      "label": "GPT-6.2 Sol max",
+      "average": 7.3,
+      "count": 9
+    },
+    {
       "id": "gpt-6.2-astra-ultra",
       "model": "gpt-6.2-astra",
       "effort": "ultra",
       "label": "GPT-6.2 Astra ultra",
       "average": 7,
-      "count": 4
+      "count": 2
+    },
+    {
+      "id": "gpt-6.2-sol-medium",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "label": "GPT-6.2 Sol medium",
+      "average": 6.7,
+      "count": 3
     },
     {
       "id": "gpt-6-astra-low",
@@ -57,10 +89,10 @@
       "count": 1
     },
     {
-      "id": "gpt-6.2-sol-medium",
-      "model": "gpt-6.2-sol",
-      "effort": "medium",
-      "label": "GPT-6.2 Sol medium",
+      "id": "gpt-6.1-sol-max",
+      "model": "gpt-6.1-sol",
+      "effort": "max",
+      "label": "GPT-6.1 Sol max",
       "average": 6,
       "count": 1
     },
@@ -73,27 +105,19 @@
       "count": 1
     },
     {
-      "id": "gpt-6.2-sol-high",
-      "model": "gpt-6.2-sol",
-      "effort": "high",
-      "label": "GPT-6.2 Sol high",
-      "average": 5.1,
-      "count": 7
-    },
-    {
       "id": "gpt-6.2-sol-xhigh",
       "model": "gpt-6.2-sol",
       "effort": "xhigh",
       "label": "GPT-6.2 Sol xhigh",
-      "average": 5,
-      "count": 6
+      "average": 3,
+      "count": 2
     },
     {
-      "id": "gpt-6.2-sol-low",
-      "model": "gpt-6.2-sol",
-      "effort": "low",
-      "label": "GPT-6.2 Sol low",
-      "average": 4,
+      "id": "gpt-6.2-astra-high",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "label": "GPT-6.2 Astra high",
+      "average": 2,
       "count": 1
     }
   ]
